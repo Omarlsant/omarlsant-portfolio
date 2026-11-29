@@ -1,7 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Project } from '../data/projects';
-import { FaGithub, FaBookOpen } from 'react-icons/fa';
+import { FaGithub, FaBookOpen, FaLock } from 'react-icons/fa';
 
 interface ProjectCardProps {
   project: Project;
@@ -59,7 +59,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, onDetailsClick, onCa
           >
             {t('projects.card.moreDetails')}
           </button>
-          {repoUrl && (
+          {repoUrl ? (
             <a
               href={repoUrl}
               target="_blank"
@@ -70,7 +70,15 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, onDetailsClick, onCa
             >
               <FaGithub className="w-5 h-5" />
             </a>
-          )}
+          ) : project.isPrivateRepo ? (
+            <span
+              title={t('projects.card.privateRepoNote')}
+              className="inline-flex items-center gap-1.5 bg-amber-50 text-amber-800 border border-amber-200/80 px-3 py-2.5 rounded-lg text-xs font-semibold whitespace-nowrap select-none"
+            >
+              <FaLock className="w-3.5 h-3.5" />
+              {t('projects.card.privateRepo')}
+            </span>
+          ) : null}
         </div>
       </div>
     </div>

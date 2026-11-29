@@ -5,6 +5,12 @@ export const aiProjectsRaw: LocalizedProjectText[] = [
     id: 'ai-1',
     category: 'AI Developer',
     title: 'Content GenerAItor',
+    featured: true,
+    featuredOrder: 4,
+    highlightTag: {
+      en: 'Full-Stack RAG · Hybrid Local/Cloud Inference',
+      es: 'RAG Full-Stack · Inferencia Híbrida Local/Nube',
+    },
     technologies: ['Python', 'FastAPI', 'React', 'TypeScript', 'TailwindCSS', 'LangChain', 'ChromaDB', 'Ollama', 'Gemini', 'Unsplash API', 'Docker', 'docker-compose', 'Git', 'Github'],
     repoUrl: 'https://github.com/Omarlsant/p-XI-llm-content-generator',
     type: 'Individual',

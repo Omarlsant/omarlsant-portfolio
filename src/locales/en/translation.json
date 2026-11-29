@@ -71,14 +71,20 @@
   },
   "projects": {
     "title": "My Architecture & Projects",
-    "desc": "Explore the solutions I have engineered, organized across Artificial Intelligence & Data, Enterprise Backend Services, and Full Stack applications.",
+    "desc": "Selection of architectures and solutions focused on Data Engineering, Lakehouse platforms, real-time engines, and applied AI, complemented by Backend and Full Stack engineering.",
+    "highlights": {
+      "badge": "Core Selection · Data-to-AI",
+      "titleHighlight": "Featured",
+      "titleRest": "Projects",
+      "subtitle": "Four flagship projects representing my current Data Engineer (Data-to-AI) focus: governed Medallion pipelines, low-latency hybrid engines, hardened LLM assistants, and full-stack RAG architectures."
+    },
     "categories": {
-      "aiSoftwareHighlight": "AI",
-      "aiSoftwareTitle": "Software Developer",
+      "aiSoftwareHighlight": "Data & AI",
+      "aiSoftwareTitle": "Additional Catalog",
       "backendHighlight": "Backend",
-      "backendTitle": "Developer",
+      "backendTitle": "Engineering",
       "fullStackHighlight": "Full Stack",
-      "fullStackTitle": "Developer"
+      "fullStackTitle": "Product Support"
     },
     "subcategories": {
       "all": "All",
@@ -88,6 +94,8 @@
     "card": {
       "moreDetails": "More Details",
       "watchCode": "Watch Code",
+      "privateRepo": "Private repo",
+      "privateRepoNote": "Private repository in progress · Engineering case study available",
       "group": "Group",
       "individual": "Individual",
       "viewCaseStudy": "View Case Study"

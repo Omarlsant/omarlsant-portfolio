@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
-import { FaTimes, FaExternalLinkAlt, FaExclamationCircle, FaCogs, FaBolt, FaChartLine } from 'react-icons/fa';
+import { FaTimes, FaExternalLinkAlt, FaExclamationCircle, FaCogs, FaBolt, FaChartLine, FaLock } from 'react-icons/fa';
 import { Project } from '../data/projects';
 
 interface CaseStudyModalProps {
@@ -160,6 +160,11 @@ const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose }) => 
               >
                 {t('caseStudy.exploreRepo')} <FaExternalLinkAlt className="w-3.5 h-3.5" />
               </a>
+            ) : project.isPrivateRepo ? (
+              <span className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-amber-800 bg-amber-50 border border-amber-200/80 px-3 py-1.5 rounded-lg">
+                <FaLock className="w-3.5 h-3.5" />
+                {t('projects.card.privateRepoNote')}
+              </span>
             ) : null}
           </div>
 

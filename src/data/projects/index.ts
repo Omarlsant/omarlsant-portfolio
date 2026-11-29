@@ -1,4 +1,6 @@
 import { LocalizedProjectText, Project } from './types';
+import { lakehouseProjectsRaw } from './lakehouseProjects';
+import { streamingAndGenAiProjectsRaw } from './streamingAndGenAiProjects';
 import { dataProjectsRaw } from './dataProjects';
 import { aiProjectsRaw } from './aiProjects';
 import { backendProjectsRaw } from './backendProjects';
@@ -15,6 +17,8 @@ export type {
 } from './types';
 
 const allRawProjects: LocalizedProjectText[] = [
+  ...lakehouseProjectsRaw,
+  ...streamingAndGenAiProjectsRaw,
   ...dataProjectsRaw,
   ...aiProjectsRaw,
   ...backendProjectsRaw,

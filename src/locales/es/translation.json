@@ -71,14 +71,20 @@
   },
   "projects": {
     "title": "Mi Arquitectura y Proyectos",
-    "desc": "Explora las soluciones que he desarrollado, organizadas en Inteligencia Artificial y Datos, Servicios Backend empresariales y aplicaciones Full Stack.",
+    "desc": "Selección de arquitecturas y soluciones enfocadas en Data Engineering, plataformas Lakehouse, sistemas en tiempo real e IA aplicada, complementadas con experiencia Backend y Full Stack.",
+    "highlights": {
+      "badge": "Selección Principal · Data-to-AI",
+      "titleHighlight": "Proyectos",
+      "titleRest": "Destacados",
+      "subtitle": "Los cuatro proyectos que mejor representan mi enfoque actual como Data Engineer (Data-to-AI): pipelines Medallion gobernados, motores híbridos de baja latencia, asistentes LLM seguros y arquitecturas RAG."
+    },
     "categories": {
-      "aiSoftwareHighlight": "AI",
-      "aiSoftwareTitle": "Software Developer",
+      "aiSoftwareHighlight": "Data & AI",
+      "aiSoftwareTitle": "Catálogo Complementario",
       "backendHighlight": "Backend",
-      "backendTitle": "Developer",
+      "backendTitle": "Engineering",
       "fullStackHighlight": "Full Stack",
-      "fullStackTitle": "Developer"
+      "fullStackTitle": "Soporte de Producto"
     },
     "subcategories": {
       "all": "Todos",
@@ -88,6 +94,8 @@
     "card": {
       "moreDetails": "Más Detalles",
       "watchCode": "Ver Código",
+      "privateRepo": "Repo privado",
+      "privateRepoNote": "Repositorio privado en desarrollo · Caso de estudio disponible",
       "group": "Grupal",
       "individual": "Individual",
       "viewCaseStudy": "Ver Caso de Estudio"
