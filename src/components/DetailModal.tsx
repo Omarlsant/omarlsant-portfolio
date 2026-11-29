@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { FaGithub, FaBookOpen, FaTimes } from 'react-icons/fa';
-import { Project } from '../data/ProjectsData';
+import { Project } from '../data/projects';
 
 interface ProjectDetailModalProps {
   project: Project;

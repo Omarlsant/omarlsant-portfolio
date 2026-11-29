@@ -8,7 +8,7 @@ import 'swiper/css/pagination';
 import 'swiper/css/effect-coverflow';
 import 'swiper/css/autoplay';
 import { FaExternalLinkAlt, FaChevronLeft, FaChevronRight, FaBookOpen } from 'react-icons/fa';
-import { Project } from '../data/ProjectsData';
+import { Project } from '../data/projects';
 import CaseStudyModal from './CaseStudyModal';
 
 export interface CarouselProjectItem {

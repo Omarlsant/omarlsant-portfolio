@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import { FaTimes, FaExternalLinkAlt, FaExclamationCircle, FaCogs, FaBolt, FaChartLine } from 'react-icons/fa';
-import { Project } from '../data/ProjectsData';
+import { Project } from '../data/projects';
 
 interface CaseStudyModalProps {
   project: Project | null;

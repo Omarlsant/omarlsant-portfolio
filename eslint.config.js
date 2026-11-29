@@ -19,6 +19,10 @@ export default tseslint.config(
     },
     rules: {
       ...reactHooks.configs.recommended.rules,
+      'max-lines': [
+        'error',
+        { max: 200, skipBlankLines: false, skipComments: false },
+      ],
       'react-refresh/only-export-components': [
         'warn',
         { allowConstantExport: true },

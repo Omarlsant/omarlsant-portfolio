@@ -1,9 +1,11 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { FaProjectDiagram, FaUserAlt, FaPaperPlane, FaServer, FaBrain, FaDatabase } from 'react-icons/fa';
 import FeaturedProjectsCarousel from '../components/FeatureCarrousel';
-import { getProjectsData } from '../data/ProjectsData';
+import ScrollToTopButton from '../components/ScrollToTopButton';
+import { getProjectsData } from '../data/projects';
+import { useScrollToTop } from '../hooks/useScrollToTop';
 
 import portfolioImage from '../assets/images/f.png';
 import keepInShape from '../assets/images/keepInShape.png';
@@ -21,16 +23,7 @@ const featuredCarouselConfig: Array<{ projectId: string; image: string }> = [
 
 const Home: React.FC = () => {
     const { t, i18n } = useTranslation();
-    const [showScrollButton, setShowScrollButton] = useState(false);
-    
-    useEffect(() => {
-        const checkScrollTop = () => { setShowScrollButton(window.scrollY > 400); };
-        window.addEventListener('scroll', checkScrollTop);
-        return () => window.removeEventListener('scroll', checkScrollTop);
-    }, []);
-
-    const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
-    
+    const { showScrollButton, scrollToTop } = useScrollToTop();
     const projects = getProjectsData(i18n.language);
 
     const featuredForCarousel = featuredCarouselConfig.map(config => {
@@ -114,13 +107,7 @@ const Home: React.FC = () => {
                 
             </div>
 
-            {showScrollButton && (
-                <button onClick={scrollToTop} className={`fixed bottom-5 right-5 p-3 rounded-full bg-slate-900 text-white shadow-xl hover:bg-slate-800 transition-all duration-300 z-50 ${ showScrollButton ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10' }`}>
-                    <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M5 15l7-7 7 7" />
-                    </svg>
-                </button>
-            )}
+            <ScrollToTopButton visible={showScrollButton} onClick={scrollToTop} positionClass="right-5 z-50" />
 
         </div>
     );

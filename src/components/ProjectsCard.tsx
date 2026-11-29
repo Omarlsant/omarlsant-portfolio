@@ -1,6 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { Project } from '../data/ProjectsData';
+import { Project } from '../data/projects';
 import { FaGithub, FaBookOpen } from 'react-icons/fa';
 
 interface ProjectCardProps {

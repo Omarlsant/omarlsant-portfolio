@@ -1,13 +1,15 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { getProjectsData, Project } from '../data/ProjectsData';
+import { getProjectsData, Project } from '../data/projects';
+import { useScrollToTop } from '../hooks/useScrollToTop';
 import ProjectCard from '../components/ProjectsCard';
 import ProjectDetailModal from '../components/DetailModal';
 import CaseStudyModal from '../components/CaseStudyModal';
+import ScrollToTopButton from '../components/ScrollToTopButton';
 
 const ProjectsPage: React.FC = () => {
     const { t, i18n } = useTranslation();
-    const [showScrollButton, setShowScrollButton] = useState(false);
+    const { showScrollButton, scrollToTop } = useScrollToTop();
     const [selectedProject, setSelectedProject] = useState<Project | null>(null);
     const [selectedCaseStudyProject, setSelectedCaseStudyProject] = useState<Project | null>(null);
     
@@ -61,14 +63,6 @@ const ProjectsPage: React.FC = () => {
             </div>
         </section>
     );
-
-    useEffect(() => {
-        const checkScrollTop = () => setShowScrollButton(window.scrollY > 400);
-        window.addEventListener('scroll', checkScrollTop);
-        return () => window.removeEventListener('scroll', checkScrollTop);
-    }, []);
-
-    const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
 
     return (
         <div className="container mx-auto max-w-6xl px-4 py-16 sm:py-24">
@@ -163,16 +157,11 @@ const ProjectsPage: React.FC = () => {
                 />
             )}
 
-            {showScrollButton && (
-                <button 
-                    onClick={scrollToTop} aria-label="Scroll to top" 
-                    className={`fixed bottom-5 right-[100px] sm:right-[110px] p-3 rounded-full bg-slate-900 text-white shadow-xl hover:bg-slate-800 transition-all duration-300 z-40 ${ showScrollButton ? 'opacity-100 scale-100 translate-y-0' : 'opacity-0 scale-90 translate-y-10' }`}
-                >
-                    <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M5 15l7-7 7 7" />
-                    </svg>
-                </button>
-            )}
+            <ScrollToTopButton
+                visible={showScrollButton}
+                onClick={scrollToTop}
+                positionClass="right-[100px] sm:right-[110px] z-40"
+            />
         </div>
     );
 };
