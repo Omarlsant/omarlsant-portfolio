@@ -1,25 +1,31 @@
 import { LanguageItem, VolunteeringItem } from './types';
 
 export const summaryEn: string[] = [
-  'AI Software Developer specialized in Python and GenAI applied to product, with a technical foundation in backend development (Java / FastAPI) and an Associate Degree in Banking and Finance. Proven hands-on experience designing RAG architectures, integrating LLMs (Ollama, Gemini Flash) with LangChain and ChromaDB, building REST APIs and containerizing services with Docker. Clear communicator and analytical problem solver with good business understanding, real ownership under pressure, and professional working proficiency in English (B2) for development environments.',
+  'I build data pipelines and architectures with SQL, Python, PySpark, and Azure to deliver reliable, well-governed data ready to power applied AI solutions and business decisions.',
+  'I am currently completing a Master in Big Data & Data Engineering at Tajamar and hold the Microsoft Certified: SQL AI Developer Associate (DP-800) certification. My focus covers the end-to-end Data-to-AI lifecycle: from ingestion, data quality, and modeling to analytical engines and applied AI systems.',
+  'Data Engineering & Lakehouse: production experience optimizing SQL queries and data integrity (MySQL), alongside end-to-end engineering projects in controlled local environments such as NovaBank FCP Lakehouse (Medallion architecture with PySpark, Delta Lake, Pandera, Redpanda, and DuckDB) and SentinelPay (hybrid Batch + Streaming engine in Python, MySQL ACID, and Java 21 verified under 50 ms in local benchmarks).',
+  'Applied AI & Execution: end-to-end RAG architectures (FastAPI, LangChain, ChromaDB) and 1st place at the Devoteam & Google Madrid Hackathon (2026) building an e-commerce platform with a Gemini/Vertex AI assistant hardened against prompt injection. My background in Banking & Finance and leading daily operations of up to 400 services reinforces strict data consistency and ownership under pressure.',
 ];
 
 export const summaryEs: string[] = [
-  'AI Software Developer especializado en Python y GenAI aplicada a producto, con sólida base técnica en desarrollo backend (Java / FastAPI) y formación en Administración de Banca y Finanzas. Aporto experiencia práctica en arquitecturas RAG, integración de modelos de lenguaje (Ollama, Gemini Flash) con LangChain y ChromaDB, diseño de APIs REST y servicios contenerizados con Docker. Destaco por una excelente capacidad de comunicación, análisis y resolución de problemas bajo presión, con visión de negocio e inglés funcional (B2) para entornos de desarrollo ágiles.',
+  'Construyo pipelines de datos y arquitecturas en SQL, Python, PySpark y Azure para entregar datos fiables, gobernados y listos para alimentar soluciones de IA aplicada y decisiones de negocio.',
+  'Curso el Máster en Big Data & Data Engineering en Tajamar y cuento con la certificación oficial Microsoft Certified: SQL AI Developer Associate (DP-800). Mi foco abarca el ciclo completo del dato (Data-to-AI): desde la ingesta, la calidad y el modelado hasta motores analíticos y aplicaciones de IA.',
+  'Ingeniería de datos y Lakehouse: experiencia profesional optimizando consultas SQL e integridad de datos en producción (MySQL), junto con proyectos propios de ingeniería en entornos controlados como NovaBank FCP Lakehouse (arquitectura Medallion con PySpark, Delta Lake, Pandera, Redpanda y DuckDB) y SentinelPay (motor híbrido Batch + Streaming en Python, MySQL ACID y Java 21 por debajo de 50 ms en benchmarks locales).',
+  'IA aplicada y criterio de ejecución: diseño de arquitecturas RAG (FastAPI, LangChain, ChromaDB) y 1.er puesto en el Hackathon de Devoteam y Google Madrid (2026) construyendo un e-commerce con asistente Gemini/Vertex AI protegido contra inyección de prompts. Mi base en Administración de Banca y Finanzas y mi etapa dirigiendo operativas de hasta 400 servicios diarios refuerzan la consistencia del dato y la responsabilidad real sobre cada entrega.',
 ];
 
 export const softSkillsEn: string[] = [
-  'High level of accountability and ownership, with a proven ability to perform under pressure in fast-paced environments.',
-  'Expert in cross-functional collaboration and highly adaptable to on-site, hybrid, or remote work models.',
-  'Strong focus on autonomous problem-solving and effective communication of technical and operational concepts.',
-  'Accessibility Awareness (WCAG).',
+  'Real ownership over end-to-end technical delivery, maintaining clarity and sound judgment under operational pressure.',
+  'Business-oriented analytical mindset grounded in Banking & Finance and high-volume operational coordination.',
+  'Clear technical communication across engineering and business stakeholders in on-site, hybrid, or remote teams.',
+  'Focus on data quality, auditable systems, and web accessibility awareness (WCAG).',
 ];
 
 export const softSkillsEs: string[] = [
-  'Alto nivel de responsabilidad y ownership, con capacidad demostrada para rendir bajo presión en entornos de alta exigencia.',
-  'Experto en colaboración transversal y alta adaptabilidad a modelos de trabajo presencial, híbrido o remoto.',
-  'Fuerte orientación a la resolución autónoma de problemas y comunicación efectiva de conceptos técnicos y operativos.',
-  'Consciencia de Accesibilidad Web (WCAG).',
+  'Responsabilidad real sobre cada entrega técnica, tomando decisiones claras y ordenadas bajo presión operativa.',
+  'Criterio de negocio respaldado por formación en Administración de Banca y Finanzas y coordinación de operativas exigentes.',
+  'Comunicación técnica directa con equipos de ingeniería y negocio en entornos presenciales, híbridos o remotos.',
+  'Enfoque en calidad del dato, sistemas auditables y estándares de accesibilidad web (WCAG).',
 ];
 
 export const volunteeringEn: VolunteeringItem = {
@@ -28,7 +34,7 @@ export const volunteeringEn: VolunteeringItem = {
   dates: 'Nov 2024 (8 hrs.)',
   platforms: 'Marte & Saturno',
   description:
-    'In a two-day engagement, tested and reviewed two platform iterations. As a frontend developer, identified and documented critical bugs across both versions, providing actionable feedback that improved usability.',
+    'In a two-day engagement, tested and reviewed two platform iterations, documenting functional bugs and delivering structured usability feedback.',
 };
 
 export const volunteeringEs: VolunteeringItem = {
@@ -37,7 +43,7 @@ export const volunteeringEs: VolunteeringItem = {
   dates: 'Nov 2024 (8 hrs.)',
   platforms: 'Marte & Saturno',
   description:
-    'Evaluación y pruebas de dos iteraciones de plataforma web en jornada de dos días. Documentación de incidencias y feedback de usabilidad y rendimiento desde la perspectiva de desarrollo frontend.',
+    'Evaluación y pruebas de dos iteraciones de plataforma web durante dos jornadas, documentando incidencias funcionales y mejoras concretas de usabilidad.',
 };
 
 export const languagesEn: LanguageItem[] = [
@@ -48,6 +54,6 @@ export const languagesEn: LanguageItem[] = [
 
 export const languagesEs: LanguageItem[] = [
   { lang: 'Español', level: 'Nativo' },
-  { lang: 'Inglés', level: 'Intermedio Alto B2' },
+  { lang: 'Inglés', level: 'Intermedio-alto B2' },
   { lang: 'Italiano', level: 'Básico' },
 ];

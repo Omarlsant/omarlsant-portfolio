@@ -7,6 +7,7 @@ import AboutHero from '../components/about/AboutHero';
 import ExperienceSection from '../components/about/ExperienceSection';
 import SkillsSection from '../components/about/SkillsSection';
 import EducationAndCertsSection from '../components/about/EducationAndCertsSection';
+import AchievementsSection from '../components/about/AchievementsSection';
 import VolunteeringAndLanguagesSection from '../components/about/VolunteeringAndLanguagesSection';
 
 const About: React.FC = () => {
@@ -27,6 +28,7 @@ const About: React.FC = () => {
           education={data.education}
           certifications={data.certifications}
         />
+        <AchievementsSection achievements={data.achievements} />
         <VolunteeringAndLanguagesSection
           volunteering={data.volunteering}
           languages={data.languages}
