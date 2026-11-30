@@ -1,4 +1,3 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
@@ -20,7 +19,7 @@ const navigationLinks: FooterLink[] = [
 
 const socialLinks = [
   { label: 'GitHub', href: 'https://github.com/Omarlsant', icon: FaGithub },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/omarlengua/', icon: FaLinkedin },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/omar-lengua/', icon: FaLinkedin },
 ];
 
 const Footer = () => {

@@ -29,4 +29,4 @@ npm run build
 
 ---
 
-Contacto: [LinkedIn](https://www.linkedin.com/in/omarlengua/) | [Email](mailto:omarns21@gmail.com)
+Contacto: [LinkedIn](https://www.linkedin.com/in/omar-lengua/) | [Email](mailto:omarns21@gmail.com)

@@ -10,12 +10,13 @@ import 'swiper/css/autoplay';
 import { FaExternalLinkAlt, FaChevronLeft, FaChevronRight, FaBookOpen, FaLock } from 'react-icons/fa';
 import { Project } from '../data/projects';
 import CaseStudyModal from './CaseStudyModal';
+import CarouselSlideHeader from './home/CarouselSlideHeader';
 
 export interface CarouselProjectItem {
   id: string;
   title: string;
   description: string;
-  imageUrl: string;
+  imageUrl?: string;
   imageFit?: 'cover' | 'contain';
   link?: string;
   project: Project;
@@ -71,7 +72,11 @@ const FeaturedProjectsCarousel: React.FC<{ projects: CarouselProjectItem[] }> = 
                 key={item.id}
                 className="bg-white border border-slate-300/90 hover:border-sky-400 rounded-2xl shadow-lg shadow-slate-300/60 overflow-hidden group transition-colors duration-200 !w-[300px] sm:!w-[350px] md:!w-[380px]"
               >
-                <img src={item.imageUrl} alt={item.title} className={imgClass} />
+                {item.imageUrl ? (
+                  <img src={item.imageUrl} alt={item.title} className={imgClass} />
+                ) : (
+                  <CarouselSlideHeader project={item.project} />
+                )}
                 <div className="p-6 bg-white relative z-10 flex flex-col">
                   <h3 className="text-xl font-bold text-slate-900 mb-2 truncate">{item.title}</h3>
                   <p className="text-sm text-slate-600 mb-5 h-16 overflow-y-auto text-ellipsis scrollbar-thin scrollbar-thumb-slate-300 scrollbar-track-transparent">

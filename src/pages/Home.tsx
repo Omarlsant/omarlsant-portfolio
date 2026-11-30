@@ -8,24 +8,20 @@ import ScrollToTopButton from '../components/ScrollToTopButton';
 import { getAchievementsData } from '../data/about';
 import { getProjectsData, Project } from '../data/projects';
 import { useScrollToTop } from '../hooks/useScrollToTop';
-
-import portfolioImage from '../assets/images/f.png';
-import keepInShape from '../assets/images/keepInShape.png';
-import flightFeelAnalizer from '../assets/images/flightFeelAnalizer.webp';
-import californiaDreaming from '../assets/images/californiaDreaming.png';
 import webScraper from '../assets/images/webScraper.webp';
 
 interface CarouselEntry {
   projectId: string;
-  image: string;
+  image?: string;
   imageFit?: 'cover' | 'contain';
 }
 
 const carouselEntries: CarouselEntry[] = [
-  { projectId: 'fs-1', image: portfolioImage, imageFit: 'contain' },
-  { projectId: 'ai-2', image: keepInShape },
-  { projectId: 'ai-3', image: flightFeelAnalizer },
-  { projectId: 'ai-4', image: californiaDreaming },
+  { projectId: 'de-1' },
+  { projectId: 'de-2' },
+  { projectId: 'de-3' },
+  { projectId: 'ai-1' },
+  { projectId: 'be-1' },
   { projectId: 'ai-7', image: webScraper },
 ];
 
