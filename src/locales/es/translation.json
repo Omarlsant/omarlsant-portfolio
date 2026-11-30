@@ -12,47 +12,51 @@
   "home": {
     "available": "Disponible para contratación",
     "name": "Omar Lengua",
-    "title": "AI Software Developer",
-    "heroDesc": "Desarrollador de software enfocado en Inteligencia Artificial Generativa aplicada a producto. Construyo plataformas RAG y APIs con Python y FastAPI, integrando modelos de lenguaje (LLMs) y búsqueda semántica con una sólida base técnica en backend y criterio de negocio.",
+    "title": "Data Engineer | SQL, Python, Azure e IA Aplicada",
+    "heroDesc": "Construyo pipelines de datos fiables, gobernados y listos para alimentar soluciones de IA aplicada y negocio.",
     "cards": {
       "projects": {
         "title": "Mis Proyectos",
-        "desc": "Explora mis proyectos en soluciones de Datos e Inteligencia Artificial, Servicios Backend y aplicaciones Full Stack."
+        "desc": "Explora mis arquitecturas en Data Engineering, plataformas Lakehouse, IA aplicada y servicios backend."
       },
       "about": {
         "title": "Sobre Mí",
-        "desc": "Conoce mi trayectoria, competencias técnicas y experiencia profesional."
+        "desc": "Conoce mi trayectoria, certificación Azure DP-800, stack técnico y experiencia."
       },
       "contact": {
         "title": "Hablemos",
-        "desc": "¿Preguntas u oportunidades laborales? Ponte en contacto."
+        "desc": "¿Oportunidades como Jr. Data Engineer o Data-to-AI? Ponte en contacto."
       },
       "explore": "Explorar"
     },
     "strategy": {
-      "title": "Uniendo Código con Estrategia",
-      "descPart1": "Mi objetivo es transformar la ejecución técnica en impacto tangible de negocio. Combinando la",
-      "backend": "Ingeniería de Software",
-      "descPart2": "con capacidades de",
-      "dataAi": "GenAI y Datos",
-      "descPart3": " para construir aplicaciones inteligentes, escalables y orientadas a producto."
+      "title": "Del Dato al Impacto en Negocio",
+      "descPart1": "Mi foco cubre el ciclo completo del dato (Data-to-AI): combino",
+      "backend": "Ingeniería de Datos y Cloud",
+      "descPart2": "con",
+      "dataAi": "IA Aplicada",
+      "descPart3": "para construir sistemas fiables, auditables y orientados a resultados."
     },
     "featured": {
-      "title": "Proyectos Destacados",
+      "title": "Muestra de Proyectos",
       "exploreRepo": "Explorar Repositorio",
       "empty": "No hay proyectos para mostrar.",
       "prevProject": "Proyecto anterior",
       "nextProject": "Proyecto siguiente",
       "viewCaseStudy": "Ver Caso de Estudio"
+    },
+    "achievements": {
+      "title": "Logros y Reconocimientos",
+      "subtitle": "Hackathons, contribuciones open source y programas de talento técnico."
     }
   },
   "caseStudy": {
     "badge": "Análisis Técnico Profundo",
     "modalTitle": "Caso de Estudio de Ingeniería",
-    "problemTitle": "El Problema & Contexto",
+    "problemTitle": "El Problema y Contexto",
     "architectureTitle": "Decisiones de Arquitectura",
-    "challengeTitle": "Desafío Técnico & Solución",
-    "metricsTitle": "Resultados & Aprendizajes",
+    "challengeTitle": "Desafío Técnico y Solución",
+    "metricsTitle": "Resultados y Aprendizajes",
     "close": "Cerrar caso de estudio",
     "exploreRepo": "Explorar Repositorio"
   },
@@ -61,7 +65,7 @@
     "experience": "Experiencia Profesional",
     "capabilities": "Competencias",
     "technicalStack": "Stack Técnico",
-    "softSkills": "Habilidades Blandas",
+    "softSkills": "Power Skills",
     "education": "Educación",
     "certifications": "Certificaciones",
     "volunteering": "Voluntariado",
@@ -71,23 +75,44 @@
   },
   "projects": {
     "title": "Mi Arquitectura y Proyectos",
-    "desc": "Explora las soluciones que he desarrollado, organizadas en Inteligencia Artificial y Datos, Servicios Backend empresariales y aplicaciones Full Stack.",
-    "categories": {
-      "aiSoftwareHighlight": "AI",
-      "aiSoftwareTitle": "Software Developer",
-      "backendHighlight": "Backend",
-      "backendTitle": "Developer",
-      "fullStackHighlight": "Full Stack",
-      "fullStackTitle": "Developer"
+    "desc": "Arquitecturas y soluciones organizadas según la jerarquía de mi stack: ingeniería de datos y cloud en primer plano, IA aplicada y base de backend y producto.",
+    "featured": {
+      "highlight": "Proyectos",
+      "rest": "Destacados",
+      "desc": "Selección principal alineada con el enfoque Data-to-AI: pipelines Medallion gobernados, motores híbridos de baja latencia, asistentes LLM seguros y arquitecturas RAG.",
+      "keyStack": "Stack clave"
     },
-    "subcategories": {
-      "all": "Todos",
-      "ai": "AI Developer",
-      "dataEngineer": "Data Engineer"
+    "stack": {
+      "data": {
+        "label": "Data Engineering y Cloud",
+        "highlight": "Data Engineering",
+        "rest": "y Cloud",
+        "desc": "Pipelines batch, calidad de datos, modelado analítico y exploración sobre conjuntos estructurados."
+      },
+      "ai": {
+        "label": "IA Aplicada y Machine Learning",
+        "highlight": "IA Aplicada",
+        "rest": "y Machine Learning",
+        "desc": "Modelos supervisados, pipelines de entrenamiento reproducibles y sistemas con LLMs."
+      },
+      "backend": {
+        "label": "Backend",
+        "highlight": "Backend",
+        "rest": "",
+        "desc": "APIs REST, persistencia relacional ACID, arquitectura orientada a objetos y pruebas automatizadas."
+      },
+      "fullstack": {
+        "label": "Frontend",
+        "highlight": "Frontend",
+        "rest": "",
+        "desc": "Interfaces interactivas, observabilidad y aplicaciones web completas en React y TypeScript."
+      }
     },
     "card": {
       "moreDetails": "Más Detalles",
       "watchCode": "Ver Código",
+      "privateRepo": "Privado",
+      "privateRepoNote": "Repositorio privado en desarrollo · Caso de estudio disponible",
       "group": "Grupal",
       "individual": "Individual",
       "viewCaseStudy": "Ver Caso de Estudio"
@@ -102,7 +127,7 @@
   "contact": {
     "title": "Contáctame",
     "desc": "¿Tienes alguna consulta o te interesa colaborar? Escríbeme a través de cualquiera de los siguientes canales.",
-    "location": "Ubicado en Madrid, España · Disponibilidad inmediata"
+    "location": "Madrid, España · Híbrido o remoto · Disponibilidad inmediata"
   },
   "footer": {
     "navigation": "Navegación",

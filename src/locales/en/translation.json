@@ -12,38 +12,42 @@
   "home": {
     "available": "Available for hiring",
     "name": "Omar Lengua",
-    "title": "AI Software Developer",
-    "heroDesc": "Software developer focused on Generative AI applied to product. I build RAG platforms and APIs with Python and FastAPI, integrating language models (LLMs) and semantic search with a solid backend foundation and business understanding.",
+    "title": "Data Engineer | SQL, Python, Azure & Applied AI",
+    "heroDesc": "I build reliable, well-governed data pipelines ready to power production AI and business solutions.",
     "cards": {
       "projects": {
         "title": "My Projects",
-        "desc": "Explore my projects across Data & AI Solutions, Backend Services, and Full Stack applications."
+        "desc": "Explore my architectures across Data Engineering, Lakehouse platforms, applied AI, and backend services."
       },
       "about": {
         "title": "About Me",
-        "desc": "Learn about my journey, technical skills and experience."
+        "desc": "Learn about my background, Azure DP-800 certification, technical stack, and experience."
       },
       "contact": {
         "title": "Let's Talk",
-        "desc": "Questions or job opportunities? Get in touch."
+        "desc": "Jr. Data Engineer or Data-to-AI opportunities? Get in touch."
       },
       "explore": "Explore"
     },
     "strategy": {
-      "title": "Bridging Code with Strategy",
-      "descPart1": "My goal is to translate technical execution into measurable business impact. By combining",
-      "backend": "Software Engineering",
+      "title": "From Reliable Data to Applied AI",
+      "descPart1": "My focus covers the end-to-end Data-to-AI lifecycle: combining",
+      "backend": "Data Engineering & Cloud",
       "descPart2": "with",
-      "dataAi": "GenAI & Data",
-      "descPart3": "capabilities, I build intelligent, scalable, product-focused applications."
+      "dataAi": "Applied AI",
+      "descPart3": "to build reliable, auditable, business-ready systems."
     },
     "featured": {
-      "title": "Featured Work",
+      "title": "Project Showcase",
       "exploreRepo": "Explore Repository",
       "empty": "No projects to display.",
       "prevProject": "Previous project",
       "nextProject": "Next project",
       "viewCaseStudy": "View Case Study"
+    },
+    "achievements": {
+      "title": "Achievements & Recognition",
+      "subtitle": "Hackathons, open-source contributions, and technical talent programs."
     }
   },
   "caseStudy": {
@@ -61,7 +65,7 @@
     "experience": "Professional Experience",
     "capabilities": "Capabilities",
     "technicalStack": "Technical Stack",
-    "softSkills": "Soft Skills",
+    "softSkills": "Power Skills",
     "education": "Education",
     "certifications": "Certifications",
     "volunteering": "Volunteering",
@@ -71,23 +75,44 @@
   },
   "projects": {
     "title": "My Architecture & Projects",
-    "desc": "Explore the solutions I have engineered, organized across Artificial Intelligence & Data, Enterprise Backend Services, and Full Stack applications.",
-    "categories": {
-      "aiSoftwareHighlight": "AI",
-      "aiSoftwareTitle": "Software Developer",
-      "backendHighlight": "Backend",
-      "backendTitle": "Developer",
-      "fullStackHighlight": "Full Stack",
-      "fullStackTitle": "Developer"
+    "desc": "Architectures and solutions ordered by stack priority: Data Engineering & Cloud first, followed by Applied AI and supporting Backend and Frontend work.",
+    "featured": {
+      "highlight": "Featured",
+      "rest": "Projects",
+      "desc": "Core Data-to-AI selection: governed Medallion pipelines, low-latency hybrid engines, hardened LLM assistants, and full-stack RAG architectures.",
+      "keyStack": "Key stack"
     },
-    "subcategories": {
-      "all": "All",
-      "ai": "AI Developer",
-      "dataEngineer": "Data Engineer"
+    "stack": {
+      "data": {
+        "label": "Data Engineering & Cloud",
+        "highlight": "Data Engineering",
+        "rest": "& Cloud",
+        "desc": "Batch pipelines, data quality validation, analytical modeling, and structured dataset exploration."
+      },
+      "ai": {
+        "label": "Applied AI & Machine Learning",
+        "highlight": "Applied AI",
+        "rest": "& Machine Learning",
+        "desc": "Supervised models, reproducible training pipelines, and applied LLM systems."
+      },
+      "backend": {
+        "label": "Backend",
+        "highlight": "Backend",
+        "rest": "",
+        "desc": "REST APIs, ACID relational persistence, object-oriented design, and automated testing."
+      },
+      "fullstack": {
+        "label": "Frontend",
+        "highlight": "Frontend",
+        "rest": "",
+        "desc": "Interactive interfaces, observability dashboards, and web applications in React and TypeScript."
+      }
     },
     "card": {
       "moreDetails": "More Details",
       "watchCode": "Watch Code",
+      "privateRepo": "Private",
+      "privateRepoNote": "Private repository in progress · Engineering case study available",
       "group": "Group",
       "individual": "Individual",
       "viewCaseStudy": "View Case Study"
@@ -102,7 +127,7 @@
   "contact": {
     "title": "Get in Touch",
     "desc": "Have a question or want to work together? Reach out through any of the channels below.",
-    "location": "Based in Madrid, Spain · Available for immediate start"
+    "location": "Madrid, Spain · Hybrid or remote · Available immediately"
   },
   "footer": {
     "navigation": "Navigation",

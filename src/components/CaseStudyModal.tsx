@@ -1,8 +1,8 @@
 import React, { useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
-import { FaTimes, FaExternalLinkAlt, FaExclamationCircle, FaCogs, FaBolt, FaChartLine } from 'react-icons/fa';
-import { Project } from '../data/ProjectsData';
+import { FaTimes, FaExternalLinkAlt, FaExclamationCircle, FaCogs, FaBolt, FaChartLine, FaLock } from 'react-icons/fa';
+import { Project } from '../data/projects';
 
 interface CaseStudyModalProps {
   project: Project | null;
@@ -160,6 +160,11 @@ const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose }) => 
               >
                 {t('caseStudy.exploreRepo')} <FaExternalLinkAlt className="w-3.5 h-3.5" />
               </a>
+            ) : project.isPrivateRepo ? (
+              <span className="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-slate-500">
+                <FaLock className="w-3.5 h-3.5 text-slate-400" />
+                {t('projects.card.privateRepoNote')}
+              </span>
             ) : null}
           </div>
 

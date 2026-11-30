@@ -19,7 +19,7 @@ const navigationLinks: FooterLink[] = [
 
 const socialLinks = [
   { label: 'GitHub', href: 'https://github.com/Omarlsant', icon: FaGithub },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/omarlengua/', icon: FaLinkedin },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/omar-lengua/', icon: FaLinkedin },
 ];
 
 const Footer = () => {

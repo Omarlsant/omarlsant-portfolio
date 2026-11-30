@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
-import { FaGithub, FaBookOpen, FaTimes } from 'react-icons/fa';
-import { Project } from '../data/ProjectsData';
+import { FaGithub, FaBookOpen, FaTimes, FaLock } from 'react-icons/fa';
+import { Project, STACK_CATEGORY_KEYS } from '../data/projects';
 
 interface ProjectDetailModalProps {
   project: Project;
@@ -69,7 +69,7 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
               {typeLabel}
             </span>
             <span className="text-slate-500 text-xs font-semibold">
-              {t('projects.modal.category')}: <span className="text-slate-700">{category}</span>
+              {t('projects.modal.category')}: <span className="text-slate-700">{t(STACK_CATEGORY_KEYS[category].label)}</span>
             </span>
           </div>
 
@@ -138,6 +138,11 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
                 <FaGithub className="w-4 h-4" />
                 {t('projects.modal.viewCode')}
               </a>
+            ) : project.isPrivateRepo ? (
+              <span className="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-slate-500">
+                <FaLock className="w-3.5 h-3.5 text-slate-400" />
+                {t('projects.card.privateRepoNote')}
+              </span>
             ) : null}
           </div>
 
