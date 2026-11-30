@@ -1,14 +1,15 @@
-import { AboutDataStructure } from './types';
+import { AboutDataStructure, AchievementItem } from './types';
 import {
+  introEn,
+  introEs,
   languagesEn,
   languagesEs,
-  softSkillsEn,
-  softSkillsEs,
-  summaryEn,
-  summaryEs,
+  valuePillarsEn,
+  valuePillarsEs,
   volunteeringEn,
   volunteeringEs,
 } from './profile';
+import { powerSkillsEn, powerSkillsEs } from './powerSkills';
 import { technicalSkillsEn, technicalSkillsEs } from './skills';
 import { experienceEn, experienceEs } from './experience';
 import { educationEn, educationEs } from './education';
@@ -22,14 +23,17 @@ export type {
   EducationItem,
   ExperienceItem,
   LanguageItem,
+  PowerSkillItem,
   TechnicalSkillCategory,
+  ValuePillar,
   VolunteeringItem,
 } from './types';
 
 export const aboutDataEn: AboutDataStructure = {
-  professionalSummary: summaryEn,
+  intro: introEn,
+  valuePillars: valuePillarsEn,
   technicalSkills: technicalSkillsEn,
-  softSkills: softSkillsEn,
+  softSkills: powerSkillsEn,
   education: educationEn,
   certifications: certificationsEn,
   achievements: achievementsEn,
@@ -39,9 +43,10 @@ export const aboutDataEn: AboutDataStructure = {
 };
 
 export const aboutDataEs: AboutDataStructure = {
-  professionalSummary: summaryEs,
+  intro: introEs,
+  valuePillars: valuePillarsEs,
   technicalSkills: technicalSkillsEs,
-  softSkills: softSkillsEs,
+  softSkills: powerSkillsEs,
   education: educationEs,
   certifications: certificationsEs,
   achievements: achievementsEs,
@@ -52,5 +57,8 @@ export const aboutDataEs: AboutDataStructure = {
 
 export const getAboutData = (lang?: string): AboutDataStructure =>
   lang?.startsWith('es') ? aboutDataEs : aboutDataEn;
+
+export const getAchievementsData = (lang?: string): AchievementItem[] =>
+  lang?.startsWith('es') ? achievementsEs : achievementsEn;
 
 export const aboutData = aboutDataEn;

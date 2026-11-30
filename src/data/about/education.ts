@@ -26,13 +26,13 @@ export const educationEn: EducationItem[] = [
 
 export const educationEs: EducationItem[] = [
   {
-    title: 'Máster Big Data & Data Engineering',
+    title: 'Máster en Big Data y Data Engineering',
     institution: 'Tajamar Tech, Madrid',
     dates: 'Sep 2026 - En curso',
     current: true,
   },
   {
-    title: 'Desarrollo Backend con Java & GenIA',
+    title: 'Desarrollo Backend con Java y GenIA',
     institution: 'Accenture y CEU San Pablo, Madrid',
     dates: 'Sep 2025 - May 2026',
   },

@@ -1,6 +1,19 @@
+export interface ValuePillar {
+  icon: 'data' | 'ai' | 'business';
+  title: string;
+  description: string;
+}
+
 export interface TechnicalSkillCategory {
   category: string;
+  tier: 'core' | 'supporting';
   skills: string[];
+}
+
+export interface PowerSkillItem {
+  title: string;
+  description: string;
+  tags: string[];
 }
 
 export interface EducationItem {
@@ -22,7 +35,7 @@ export interface AchievementItem {
   title: string;
   date: string;
   description: string;
-  highlight?: string;
+  highlight: string;
 }
 
 export interface ExperienceItem {
@@ -31,7 +44,7 @@ export interface ExperienceItem {
   location: string;
   dates: string;
   duration?: string;
-  description: string;
+  description?: string;
   descrip?: string[];
 }
 
@@ -49,9 +62,10 @@ export interface LanguageItem {
 }
 
 export interface AboutDataStructure {
-  professionalSummary: string[];
+  intro: string;
+  valuePillars: ValuePillar[];
   technicalSkills: TechnicalSkillCategory[];
-  softSkills: string[];
+  softSkills: PowerSkillItem[];
   education: EducationItem[];
   certifications: CertificationItem[];
   achievements: AchievementItem[];

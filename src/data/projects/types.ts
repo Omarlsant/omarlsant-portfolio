@@ -1,8 +1,5 @@
-export type ProjectCategory =
-  | 'Data Engineer'
-  | 'AI Developer'
-  | 'Backend Developer'
-  | 'Full Stack Developer';
+/** Categorías ordenadas según la jerarquía del stack técnico. */
+export type ProjectCategory = 'data' | 'ai' | 'backend' | 'fullstack';
 
 export type ProjectType = 'Group' | 'Individual';
 

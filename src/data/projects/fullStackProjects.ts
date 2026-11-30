@@ -3,7 +3,7 @@ import { LocalizedProjectText } from './types';
 export const fullStackProjectsRaw: LocalizedProjectText[] = [
   {
     id: 'fs-1',
-    category: 'Full Stack Developer',
+    category: 'fullstack',
     title: 'Omarlsant Portfolio - Front-end',
     technologies: ['React Js & Vite', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Git', 'Github'],
     repoUrl: 'https://github.com/Omarlsant/omarlsant-portfolio',
@@ -33,7 +33,7 @@ export const fullStackProjectsRaw: LocalizedProjectText[] = [
   },
   {
     id: 'fs-2',
-    category: 'Full Stack Developer',
+    category: 'fullstack',
     title: 'Fhios Manager - Full Stack',
     technologies: ['React Js & Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL', 'Git', 'Github'],
     repoUrl: 'https://github.com/juanvprada/fhios-manager-client',
@@ -49,7 +49,7 @@ export const fullStackProjectsRaw: LocalizedProjectText[] = [
   },
   {
     id: 'fs-3',
-    category: 'Full Stack Developer',
+    category: 'fullstack',
     title: 'Bio Blog - Full Stack',
     technologies: ['React Js & Vite', 'Tailwind CSS', 'Node.js', 'Firebase', 'Git', 'Github'],
     repoUrl: 'https://github.com/Omarlsant/bio-blog',
@@ -61,22 +61,6 @@ export const fullStackProjectsRaw: LocalizedProjectText[] = [
     detailedDescription: {
       en: 'Full Stack collaborative blog project with React, Vite and Firebase backend, implementing authentication, article publication, content management and responsive layouts.',
       es: 'Proyecto Full Stack de plataforma de blog con React y Firebase, implementando autenticación, publicación de artículos, gestión de contenidos y maquetación adaptativa.',
-    },
-  },
-  {
-    id: 'fs-4',
-    category: 'Full Stack Developer',
-    title: "Simpson's Museum - Back-end",
-    technologies: ['Vanilla JavaScript', 'Node.js', 'Express', 'Sequelize', 'PostgreSQL', 'JWT', 'Git', 'Github'],
-    repoUrl: 'https://github.com/LorelizDev/simpsons-memeseum-project',
-    type: 'Group',
-    description: {
-      en: 'Back-end development for a "The Simpsons" themed application.',
-      es: 'Desarrollo Backend para aplicación temática con arquitectura MVC, Sequelize y PostgreSQL.',
-    },
-    detailedDescription: {
-      en: "Backend implementation for the Simpson's Museum app: database modeling, server structure, JWT authentication, and REST APIs with Node.js, Express, Sequelize and PostgreSQL.",
-      es: 'Desarrollo del backend para el proyecto: diseño del modelo de datos, estructuración del servidor, autenticación JWT y endpoints REST con Node.js, Express, Sequelize y PostgreSQL.',
     },
   },
 ];

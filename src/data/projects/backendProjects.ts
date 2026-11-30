@@ -3,7 +3,7 @@ import { LocalizedProjectText } from './types';
 export const backendProjectsRaw: LocalizedProjectText[] = [
   {
     id: 'be-1',
-    category: 'Backend Developer',
+    category: 'backend',
     title: 'SpringHotelApp',
     technologies: ['Java', 'Spring MVC', 'Hibernate', 'MySQL', 'JSP', 'Apache Tomcat', 'Git', 'Github'],
     repoUrl: 'https://github.com/Omarlsant/spring-hotel-app',
@@ -33,7 +33,7 @@ export const backendProjectsRaw: LocalizedProjectText[] = [
   },
   {
     id: 'be-2',
-    category: 'Backend Developer',
+    category: 'backend',
     title: 'App-Comercio',
     technologies: ['Java 21', 'POO', 'Eclipse Temurin', 'Clean Architecture', 'Git', 'Github'],
     repoUrl: 'https://github.com/Omarlsant/app-comercio',
@@ -63,7 +63,7 @@ export const backendProjectsRaw: LocalizedProjectText[] = [
   },
   {
     id: 'be-3',
-    category: 'Backend Developer',
+    category: 'backend',
     title: 'Crud Task',
     technologies: ['Python', 'Django', 'Django REST Framework', 'SQLite', 'uv', 'CoreAPI', 'Git', 'Github'],
     repoUrl: 'https://github.com/Omarlsant/crud-task',

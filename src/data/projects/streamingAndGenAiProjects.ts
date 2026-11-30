@@ -3,7 +3,7 @@ import { LocalizedProjectText } from './types';
 export const streamingAndGenAiProjectsRaw: LocalizedProjectText[] = [
   {
     id: 'de-2',
-    category: 'Data Engineer',
+    category: 'data',
     title: 'SentinelPay',
     featured: true,
     featuredOrder: 2,
@@ -54,15 +54,15 @@ export const streamingAndGenAiProjectsRaw: LocalizedProjectText[] = [
   },
   {
     id: 'de-3',
-    category: 'AI Developer',
-    title: 'Hogar Kit (Hackathon Devoteam & Google)',
+    category: 'ai',
+    title: 'Hogar Kit',
     featured: true,
     featuredOrder: 3,
     isPrivateRepo: true,
     type: 'Group',
     highlightTag: {
-      en: '1st Place · Devoteam & Google Madrid',
-      es: '1.er Puesto · Devoteam & Google Madrid',
+      en: '1st Place · Devoteam & Google Madrid Hackathon',
+      es: '1.er Puesto · Hackathon Devoteam y Google Madrid',
     },
     technologies: [
       'Python 3.12',

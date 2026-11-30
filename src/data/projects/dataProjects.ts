@@ -3,7 +3,7 @@ import { LocalizedProjectText } from './types';
 export const dataProjectsRaw: LocalizedProjectText[] = [
   {
     id: 'ai-7',
-    category: 'Data Engineer',
+    category: 'data',
     title: 'Job Scraper (Python)',
     technologies: ['Python', 'Selenium', 'BeautifulSoup', 'Pandas', 'NumPy', 'Git', 'Github'],
     repoUrl: 'https://github.com/Omarlsant/job-scraper',
@@ -33,7 +33,7 @@ export const dataProjectsRaw: LocalizedProjectText[] = [
   },
   {
     id: 'da-1',
-    category: 'Data Engineer',
+    category: 'data',
     title: 'EDA: Global and Regional Migration',
     technologies: ['Python', 'Jupyter Notebook', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Git', 'Github'],
     repoUrl: 'https://github.com/Bootcamp-IA-P4/world-population-migration-eda',
@@ -49,7 +49,7 @@ export const dataProjectsRaw: LocalizedProjectText[] = [
   },
   {
     id: 'da-2',
-    category: 'Data Engineer',
+    category: 'data',
     title: 'EDA: Synthetic Stock Market Data',
     technologies: ['Python', 'Jupyter Notebook', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'SciPy', 'Git', 'Github'],
     repoUrl: 'https://github.com/Bootcamp-IA-P4/stock-market-eda',

@@ -3,7 +3,7 @@ import { LocalizedProjectText } from './types';
 export const aiProjectsRaw: LocalizedProjectText[] = [
   {
     id: 'ai-1',
-    category: 'AI Developer',
+    category: 'ai',
     title: 'Content GenerAItor',
     featured: true,
     featuredOrder: 4,
@@ -11,7 +11,7 @@ export const aiProjectsRaw: LocalizedProjectText[] = [
       en: 'Full-Stack RAG · Hybrid Local/Cloud Inference',
       es: 'RAG Full-Stack · Inferencia Híbrida Local/Nube',
     },
-    technologies: ['Python', 'FastAPI', 'React', 'TypeScript', 'TailwindCSS', 'LangChain', 'ChromaDB', 'Ollama', 'Gemini', 'Unsplash API', 'Docker', 'docker-compose', 'Git', 'Github'],
+    technologies: ['Python', 'FastAPI', 'LangChain', 'ChromaDB', 'Ollama', 'Gemini', 'React', 'TypeScript', 'TailwindCSS', 'Unsplash API', 'Docker', 'docker-compose', 'Git', 'Github'],
     repoUrl: 'https://github.com/Omarlsant/p-XI-llm-content-generator',
     type: 'Individual',
     description: {
@@ -39,7 +39,7 @@ export const aiProjectsRaw: LocalizedProjectText[] = [
   },
   {
     id: 'ai-2',
-    category: 'AI Developer',
+    category: 'ai',
     title: 'Keep in Shape',
     technologies: ['Python', 'Dash', 'Flask', 'Supabase', 'Docker', 'docker-compose', 'Jupyter Notebook', 'Pandas', 'Scikit-learn', 'Git', 'Github'],
     repoUrl: 'https://github.com/fergarcat/multiclass_prediction_obesity_risk',
@@ -69,7 +69,7 @@ export const aiProjectsRaw: LocalizedProjectText[] = [
   },
   {
     id: 'ai-3',
-    category: 'AI Developer',
+    category: 'ai',
     title: 'Flight Satisfaction Prediction',
     technologies: ['Python', 'Flask', 'MySQL', 'Docker', 'docker-compose', 'Jupyter Notebook', 'Pandas', 'Scikit-learn', 'HTML', 'CSS', 'Git', 'Github'],
     repoUrl: 'https://github.com/Bootcamp-IA-P4/flight-feel-analyzer',
@@ -99,7 +99,7 @@ export const aiProjectsRaw: LocalizedProjectText[] = [
   },
   {
     id: 'ai-4',
-    category: 'AI Developer',
+    category: 'ai',
     title: 'Housing Price Prediction',
     technologies: ['Python', 'Flask', 'MySQL', 'Docker', 'docker-compose', 'Jupyter Notebook', 'Pandas', 'Scikit-learn', 'HTML', 'CSS', 'Git', 'Github'],
     repoUrl: 'https://github.com/Bootcamp-IA-P4/e1_regression',
@@ -111,22 +111,6 @@ export const aiProjectsRaw: LocalizedProjectText[] = [
     detailedDescription: {
       en: 'Implements a RESTful API built with Flask and a web interface to predict median housing values using a Scikit-learn regression model trained on California Housing data, with inputs and predictions persisted in MySQL.',
       es: 'Implementa una API REST con Flask e interfaz web para predecir el valor mediano de viviendas mediante un modelo de regresión Scikit-learn entrenado sobre California Housing, guardando consultas en MySQL.',
-    },
-  },
-  {
-    id: 'ai-9',
-    category: 'AI Developer',
-    title: 'Digital Taximeter (Python)',
-    technologies: ['Python', 'Javascript', 'React Vite', 'Tkinter', 'Unittest', 'Git', 'Docker', 'Docker-compose', 'Documentation'],
-    repoUrl: 'https://github.com/Omarlsant/app-taximetro',
-    type: 'Individual',
-    description: {
-      en: 'Digital taximeter application with Tkinter and Docker.',
-      es: 'Aplicación de taxímetro digital con Tkinter y Docker.',
-    },
-    detailedDescription: {
-      en: 'Digital taximeter simulation app developed with Python and Tkinter for distance/time fare calculations. Includes unit tests, documentation, and Docker containerization.',
-      es: 'Simulador de taxímetro digital en Python y Tkinter para cálculo de tarifas según distancia y tiempo transcurrido. Incluye pruebas unitarias con Unittest y despliegue contenedorizado.',
     },
   },
 ];

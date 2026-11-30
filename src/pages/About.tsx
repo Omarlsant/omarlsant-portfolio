@@ -7,7 +7,6 @@ import AboutHero from '../components/about/AboutHero';
 import ExperienceSection from '../components/about/ExperienceSection';
 import SkillsSection from '../components/about/SkillsSection';
 import EducationAndCertsSection from '../components/about/EducationAndCertsSection';
-import AchievementsSection from '../components/about/AchievementsSection';
 import VolunteeringAndLanguagesSection from '../components/about/VolunteeringAndLanguagesSection';
 
 const About: React.FC = () => {
@@ -18,7 +17,7 @@ const About: React.FC = () => {
   return (
     <section id="about" className="py-16 md:py-24 text-slate-800 bg-slate-50">
       <div className="container mx-auto px-4 md:px-8 max-w-5xl">
-        <AboutHero paragraphs={data.professionalSummary} />
+        <AboutHero intro={data.intro} pillars={data.valuePillars} />
         <ExperienceSection experience={data.experience} />
         <SkillsSection
           technicalSkills={data.technicalSkills}
@@ -28,7 +27,6 @@ const About: React.FC = () => {
           education={data.education}
           certifications={data.certifications}
         />
-        <AchievementsSection achievements={data.achievements} />
         <VolunteeringAndLanguagesSection
           volunteering={data.volunteering}
           languages={data.languages}

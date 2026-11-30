@@ -3,7 +3,7 @@ import { LocalizedProjectText } from './types';
 export const lakehouseProjectsRaw: LocalizedProjectText[] = [
   {
     id: 'de-1',
-    category: 'Data Engineer',
+    category: 'data',
     title: 'NovaBank FCP Lakehouse',
     featured: true,
     featuredOrder: 1,
@@ -59,7 +59,7 @@ export const lakehouseProjectsRaw: LocalizedProjectText[] = [
   },
   {
     id: 'de-4',
-    category: 'Data Engineer',
+    category: 'data',
     title: 'NovaBank Lakehouse Core (Batch & ML)',
     featured: false,
     isPrivateRepo: true,

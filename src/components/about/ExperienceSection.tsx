@@ -14,31 +14,42 @@ const ExperienceSection: React.FC<ExperienceSectionProps> = ({ experience }) => 
       <h3 className="text-3xl font-bold mb-8 text-center text-slate-900">
         {t('about.experience')}
       </h3>
-      {experience.map((exp, index) => (
-        <div
-          key={index}
-          className="bg-slate-50 border border-slate-200 rounded-xl p-5 sm:p-6 mb-6 border-l-4 border-l-slate-400"
-        >
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-2">
-            <h4 className="text-xl font-bold text-slate-900">
-              {exp.role}{' '}
-              <span className="text-sky-600 font-semibold text-lg">@ {exp.company}</span>
-            </h4>
-            <span className="text-sm font-semibold bg-slate-200 text-slate-600 px-3 py-1 rounded-full w-fit mt-2 sm:mt-0">
-              {exp.dates} {exp.duration}
-            </span>
+      <div className="space-y-4">
+        {experience.map((exp, index) => (
+          <div
+            key={index}
+            className="bg-white border border-slate-200 rounded-xl p-5 sm:p-6 border-l-4 border-l-slate-400 shadow-sm"
+          >
+            <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 mb-1.5">
+              <div className="min-w-0">
+                <h4 className="text-lg sm:text-xl font-bold text-slate-900 leading-snug">
+                  {exp.role}{' '}
+                  <span className="text-sky-600 font-semibold">@ {exp.company}</span>
+                </h4>
+                <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">
+                  {exp.location}
+                </p>
+              </div>
+              <span className="text-xs sm:text-sm font-semibold bg-slate-100 text-slate-600 border border-slate-200 px-3 py-1 rounded-full whitespace-nowrap shrink-0 w-fit">
+                {exp.dates} {exp.duration}
+              </span>
+            </div>
+
+            {exp.description && (
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed mt-3">
+                {exp.description}
+              </p>
+            )}
+            {exp.descrip && exp.descrip.length > 0 && (
+              <ul className="list-disc list-outside ml-5 text-slate-600 text-sm sm:text-base space-y-1.5 mt-3 leading-relaxed">
+                {exp.descrip.map((item, i) => (
+                  <li key={i}>{item}</li>
+                ))}
+              </ul>
+            )}
           </div>
-          <p className="text-sm font-medium text-slate-500 mb-4 uppercase tracking-wider">
-            {exp.location}
-          </p>
-          <p className="text-base text-slate-700 leading-relaxed mb-4">{exp.description}</p>
-          <ul className="list-disc list-outside ml-5 text-slate-600 text-base space-y-2">
-            {exp.descrip?.map((item, i) => (
-              <li key={i}>{item}</li>
-            ))}
-          </ul>
-        </div>
-      ))}
+        ))}
+      </div>
     </div>
   );
 };

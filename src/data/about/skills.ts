@@ -3,6 +3,7 @@ import { TechnicalSkillCategory } from './types';
 export const technicalSkillsEn: TechnicalSkillCategory[] = [
   {
     category: 'Data Engineering & Cloud (Core)',
+    tier: 'core',
     skills: [
       'SQL (T-SQL, PostgreSQL, MySQL)',
       'Python',
@@ -18,6 +19,7 @@ export const technicalSkillsEn: TechnicalSkillCategory[] = [
   },
   {
     category: 'Applied AI & Machine Learning',
+    tier: 'core',
     skills: [
       'GenAI',
       'RAG Architectures',
@@ -32,6 +34,7 @@ export const technicalSkillsEn: TechnicalSkillCategory[] = [
   },
   {
     category: 'Backend & Engineering',
+    tier: 'supporting',
     skills: [
       'FastAPI',
       'Java 21 (Spring Boot, Spring MVC)',
@@ -43,13 +46,15 @@ export const technicalSkillsEn: TechnicalSkillCategory[] = [
   },
   {
     category: 'Frontend (Product Support / Observability)',
+    tier: 'supporting',
     skills: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
   },
 ];
 
 export const technicalSkillsEs: TechnicalSkillCategory[] = [
   {
-    category: 'Data Engineering & Cloud (Núcleo)',
+    category: 'Data Engineering y Cloud (Núcleo)',
+    tier: 'core',
     skills: [
       'SQL (T-SQL, PostgreSQL, MySQL)',
       'Python',
@@ -64,7 +69,8 @@ export const technicalSkillsEs: TechnicalSkillCategory[] = [
     ],
   },
   {
-    category: 'IA Aplicada & Machine Learning',
+    category: 'IA Aplicada y Machine Learning',
+    tier: 'core',
     skills: [
       'GenAI',
       'Arquitecturas RAG',
@@ -78,7 +84,8 @@ export const technicalSkillsEs: TechnicalSkillCategory[] = [
     ],
   },
   {
-    category: 'Backend & Ingeniería',
+    category: 'Backend e Ingeniería',
+    tier: 'supporting',
     skills: [
       'FastAPI',
       'Java 21 (Spring Boot, Spring MVC)',
@@ -90,6 +97,7 @@ export const technicalSkillsEs: TechnicalSkillCategory[] = [
   },
   {
     category: 'Frontend (Soporte de producto / Observabilidad)',
+    tier: 'supporting',
     skills: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
   },
 ];

@@ -161,8 +161,8 @@ const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose }) => 
                 {t('caseStudy.exploreRepo')} <FaExternalLinkAlt className="w-3.5 h-3.5" />
               </a>
             ) : project.isPrivateRepo ? (
-              <span className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-amber-800 bg-amber-50 border border-amber-200/80 px-3 py-1.5 rounded-lg">
-                <FaLock className="w-3.5 h-3.5" />
+              <span className="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-slate-500">
+                <FaLock className="w-3.5 h-3.5 text-slate-400" />
                 {t('projects.card.privateRepoNote')}
               </span>
             ) : null}

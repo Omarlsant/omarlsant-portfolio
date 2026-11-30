@@ -1,14 +1,19 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { TechnicalSkillCategory } from '../../data/about';
+import { PowerSkillItem, TechnicalSkillCategory } from '../../data/about';
 
 interface SkillsSectionProps {
   technicalSkills: TechnicalSkillCategory[];
-  softSkills: string[];
+  softSkills: PowerSkillItem[];
 }
 
 const cardClass =
-  'bg-white border border-slate-200 rounded-2xl shadow-xl shadow-slate-200/40 p-6 sm:p-8 hover:border-sky-200 transition-colors duration-300';
+  'bg-white border border-slate-200 rounded-2xl shadow-xl shadow-slate-200/40 p-6 sm:p-8 hover:border-sky-200 transition-colors duration-300 flex flex-col';
+
+const getChipClass = (tier: TechnicalSkillCategory['tier']): string =>
+  tier === 'core'
+    ? 'bg-sky-50 text-sky-700 border-sky-100'
+    : 'bg-slate-100 text-slate-700 border-slate-200';
 
 const SkillsSection: React.FC<SkillsSectionProps> = ({ technicalSkills, softSkills }) => {
   const { t } = useTranslation();
@@ -18,7 +23,7 @@ const SkillsSection: React.FC<SkillsSectionProps> = ({ technicalSkills, softSkil
       <h3 className="text-3xl font-bold mb-8 text-center text-slate-900">
         {t('about.capabilities')}
       </h3>
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
         <div className={cardClass}>
           <h4 className="text-2xl font-bold mb-6 text-sky-600 border-b border-slate-100 pb-4">
             {t('about.technicalStack')}
@@ -30,7 +35,7 @@ const SkillsSection: React.FC<SkillsSectionProps> = ({ technicalSkills, softSkil
                 {cat.skills.map((skill, i) => (
                   <span
                     key={i}
-                    className="bg-sky-50 text-sky-700 text-sm font-semibold px-3 py-1.5 rounded-lg border border-sky-100"
+                    className={`text-sm font-semibold px-3 py-1.5 rounded-lg border ${getChipClass(cat.tier)}`}
                   >
                     {skill}
                   </span>
@@ -44,14 +49,24 @@ const SkillsSection: React.FC<SkillsSectionProps> = ({ technicalSkills, softSkil
           <h4 className="text-2xl font-bold mb-6 text-sky-600 border-b border-slate-100 pb-4">
             {t('about.softSkills')}
           </h4>
-          <ul className="grid grid-cols-1 gap-y-5 gap-x-2 text-slate-700 font-medium">
-            {softSkills.map((skill, index) => (
-              <li key={index} className="flex text-justify items-start gap-2">
-                <span className="w-1.5 h-1.5 bg-sky-500 rounded-full block mt-2 flex-shrink-0" />
-                {skill}
-              </li>
+          <div className="flex flex-col justify-between gap-6 flex-grow">
+            {softSkills.map((item) => (
+              <div key={item.title}>
+                <h5 className="font-bold text-slate-800 mb-1.5">{item.title}</h5>
+                <p className="text-sm text-slate-600 leading-relaxed mb-3">{item.description}</p>
+                <div className="flex flex-wrap gap-2">
+                  {item.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="bg-sky-50 text-sky-700 text-xs font-semibold px-2.5 py-1 rounded-lg border border-sky-100"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
             ))}
-          </ul>
+          </div>
         </div>
       </div>
     </div>
