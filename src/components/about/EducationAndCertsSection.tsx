@@ -8,7 +8,7 @@ interface EducationAndCertsSectionProps {
 }
 
 const sectionCardClass =
-  'bg-slate-50 border border-slate-200 rounded-xl p-5 sm:p-6 border-l-4 border-l-sky-500';
+  'group bg-white border border-slate-200 rounded-xl p-5 sm:p-6 border-l-4 border-l-sky-500 shadow-md shadow-slate-200/40 hover:border-sky-300 hover:shadow-xl hover:shadow-sky-100/60 hover:-translate-y-1 transition-all duration-300';
 
 const EducationAndCertsSection: React.FC<EducationAndCertsSectionProps> = ({
   education,
@@ -25,7 +25,7 @@ const EducationAndCertsSection: React.FC<EducationAndCertsSectionProps> = ({
         <div className="space-y-4">
           {education.map((edu, index) => (
             <div key={index} className={sectionCardClass}>
-              <h4 className="text-lg font-bold text-slate-900 mb-1">
+              <h4 className="text-lg font-bold text-slate-900 group-hover:text-sky-700 transition-colors mb-1">
                 {edu.title}{' '}
                 {edu.current && (
                   <span className="text-xs bg-sky-100 text-sky-700 font-bold px-2 py-0.5 rounded ml-2 uppercase tracking-wide">
@@ -48,7 +48,7 @@ const EducationAndCertsSection: React.FC<EducationAndCertsSectionProps> = ({
           {certifications.map((cert, index) => (
             <div key={index} className={`${sectionCardClass} flex items-center justify-between`}>
               <div className="flex-grow pr-4">
-                <h4 className="text-base font-bold text-slate-900 leading-tight mb-1">
+                <h4 className="text-base font-bold text-slate-900 group-hover:text-sky-700 transition-colors leading-tight mb-1">
                   {cert.name}
                 </h4>
                 <p className="text-sm font-medium text-slate-500">{cert.issuer}</p>
@@ -61,7 +61,7 @@ const EducationAndCertsSection: React.FC<EducationAndCertsSectionProps> = ({
                   <img
                     src={cert.badgeUrl}
                     alt={cert.name}
-                    className="w-full h-full object-contain mix-blend-multiply"
+                    className="w-full h-full object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105"
                   />
                 </div>
               )}

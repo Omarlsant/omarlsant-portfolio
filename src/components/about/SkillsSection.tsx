@@ -8,7 +8,7 @@ interface SkillsSectionProps {
 }
 
 const cardClass =
-  'bg-white border border-slate-200 rounded-2xl shadow-xl shadow-slate-200/40 p-6 sm:p-8 hover:border-sky-200 transition-colors duration-300 flex flex-col';
+  'bg-white border border-slate-200 rounded-2xl shadow-lg shadow-slate-200/40 p-6 sm:p-8 hover:border-sky-300 hover:shadow-xl hover:shadow-sky-100/60 hover:-translate-y-1 transition-all duration-300 flex flex-col';
 
 const getChipClass = (tier: TechnicalSkillCategory['tier']): string =>
   tier === 'core'

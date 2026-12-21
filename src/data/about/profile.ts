@@ -1,29 +1,29 @@
 import { LanguageItem, ValuePillar, VolunteeringItem } from './types';
 
 export const introEn =
-  'Data Engineer focused on the end-to-end Data-to-AI lifecycle with SQL, Python, PySpark, and Azure. Currently completing a Master in Big Data & Data Engineering at Tajamar and certified as Microsoft SQL AI Developer Associate (DP-800).';
+  'Focused on data engineering and applied AI while completing a Master\'s in Big Data at Tajamar. My background in Banking & Finance and hands-on startup experience bring structure, business judgment, and validated delivery.';
 
 export const introEs =
-  'Data Engineer enfocado en el ciclo completo del dato (Data-to-AI) con SQL, Python, PySpark y Azure. Curso el Máster en Big Data y Data Engineering en Tajamar y cuento con la certificación oficial Microsoft Certified: SQL AI Developer Associate (DP-800).';
+  'Me enfoco en ingeniería de datos e IA aplicada mientras curso el Máster en Big Data en Tajamar. Antes estudié Banca y Finanzas; esa base, sumada a mi paso por una startup tecnológica, me da orden, criterio de negocio y foco en entregas útiles bien validadas.';
 
 export const valuePillarsEn: ValuePillar[] = [
   {
     icon: 'data',
     title: 'Data Engineering & Lakehouse',
     description:
-      'Production SQL optimization and data integrity (MySQL), alongside Medallion Lakehouse pipelines (PySpark, Delta Lake, Pandera, DuckDB) and sub-50 ms hybrid Batch + Streaming engines.',
+      'Structured pipelines, data quality controls, and Lakehouse or hybrid architectures ready for analytics.',
   },
   {
     icon: 'ai',
     title: 'Applied AI on Solid Data',
     description:
-      'RAG architectures (FastAPI, LangChain, ChromaDB), explainable ML (SHAP), and Gemini/Vertex AI assistants with prompt-injection defenses built for real business workflows.',
+      'RAG workflows, explainable ML, and safeguarded assistants, directing implementation under my own control.',
   },
   {
     icon: 'business',
-    title: 'Business Mindset & Ownership',
+    title: 'Business & Execution',
     description:
-      'Grounded in Banking & Finance and leading high-volume operations of up to 400 daily services, bringing data consistency, calm decision-making under pressure, and clear delivery ownership.',
+      'Results-driven execution, operational discipline, and direct communication between tech and business.',
   },
 ];
 
@@ -32,19 +32,19 @@ export const valuePillarsEs: ValuePillar[] = [
     icon: 'data',
     title: 'Ingeniería de Datos y Lakehouse',
     description:
-      'Optimización SQL e integridad del dato en producción (MySQL), junto a pipelines Medallion (PySpark, Delta Lake, Pandera, DuckDB) y motores híbridos Batch + Streaming por debajo de 50 ms.',
+      'Pipelines estructurados, calidad del dato y arquitecturas Lakehouse o híbridas listas para analítica.',
   },
   {
     icon: 'ai',
-    title: 'IA Aplicada sobre Datos Sólidos',
+    title: 'IA Aplicada sobre Datos',
     description:
-      'Arquitecturas RAG (FastAPI, LangChain, ChromaDB), ML explicable (SHAP) y asistentes Gemini/Vertex AI protegidos contra inyección de prompts orientados a negocio.',
+      'Flujos RAG, ML explicable y asistentes con guardarraíles, dirigiendo la implementación con control propio.',
   },
   {
     icon: 'business',
-    title: 'Criterio de Negocio y Ejecución',
+    title: 'Negocio y Ejecución',
     description:
-      'Base en Administración de Banca y Finanzas y dirección operativa de hasta 400 servicios diarios, protegiendo la consistencia del dato con responsabilidad real sobre cada entrega.',
+      'Enfoque práctico orientado a resultados, orden operativo y comunicación directa entre tecnología y negocio.',
   },
 ];
 
@@ -54,13 +54,13 @@ export const volunteeringEn: VolunteeringItem = {
   dates: 'Nov 2024 (8 hrs.)',
   platforms: 'Marte & Saturno',
   description:
-    'In a two-day engagement, tested and reviewed two platform iterations, documenting functional bugs and delivering structured usability feedback.',
+    'Tested and reviewed two web platform iterations across a two-day session, documenting functional bugs and actionable usability improvements.',
 };
 
 export const volunteeringEs: VolunteeringItem = {
   role: 'User Tester',
   organization: 'Fundación Telefónica',
-  dates: 'Nov 2024 (8 hrs.)',
+  dates: 'Nov. 2024 (8 h)',
   platforms: 'Marte y Saturno',
   description:
     'Evaluación y pruebas de dos iteraciones de plataforma web durante dos jornadas, documentando incidencias funcionales y mejoras concretas de usabilidad.',
@@ -68,7 +68,7 @@ export const volunteeringEs: VolunteeringItem = {
 
 export const languagesEn: LanguageItem[] = [
   { lang: 'Spanish', level: 'Native' },
-  { lang: 'English', level: 'Upper Intermediate B2' },
+  { lang: 'English', level: 'Upper-Intermediate B2' },
   { lang: 'Italian', level: 'Basic' },
 ];
 

@@ -18,11 +18,11 @@ const ExperienceSection: React.FC<ExperienceSectionProps> = ({ experience }) => 
         {experience.map((exp, index) => (
           <div
             key={index}
-            className="bg-white border border-slate-200 rounded-xl p-5 sm:p-6 border-l-4 border-l-slate-400 shadow-sm"
+            className="group bg-white border border-slate-200 rounded-xl p-5 sm:p-6 border-l-4 border-l-slate-400 hover:border-sky-300 hover:border-l-sky-500 shadow-md shadow-slate-200/40 hover:shadow-xl hover:shadow-sky-100/60 hover:-translate-y-1 transition-all duration-300"
           >
             <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 mb-1.5">
               <div className="min-w-0">
-                <h4 className="text-lg sm:text-xl font-bold text-slate-900 leading-snug">
+                <h4 className="text-lg sm:text-xl font-bold text-slate-900 group-hover:text-sky-700 transition-colors leading-snug">
                   {exp.role}{' '}
                   <span className="text-sky-600 font-semibold">@ {exp.company}</span>
                 </h4>

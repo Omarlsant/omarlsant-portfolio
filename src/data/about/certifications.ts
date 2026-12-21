@@ -1,17 +1,10 @@
-import microsoftDp800Badge from '../../assets/images/microsoft-dp-800.webp';
-import microsoftAiBadge from '../../assets/images/microsoft-ai.png';
-import microsoftScBadge from '../../assets/images/microsoft-sc.png';
-import googleCertBadge from '../../assets/images/google-sc.webp';
-import pythonCertBadge from '../../assets/images/python-ess.png';
+import microsoftDp800Badge from '../../assets/images/certifications/microsoft-dp-800.webp';
+import microsoftAiBadge from '../../assets/images/certifications/microsoft-ai.png';
+import microsoftScBadge from '../../assets/images/certifications/microsoft-sc.png';
+import googleCertBadge from '../../assets/images/certifications/google-sc.webp';
 import { CertificationItem } from './types';
 
 export const certificationsEn: CertificationItem[] = [
-  {
-    name: 'Microsoft Certified: SQL AI Developer Associate',
-    issuer: 'Microsoft (DP-800)',
-    date: 'November 2026',
-    badgeUrl: microsoftDp800Badge,
-  },
   {
     name: 'AI-900: Azure AI Fundamentals',
     issuer: 'Microsoft',
@@ -28,19 +21,14 @@ export const certificationsEn: CertificationItem[] = [
     badgeUrl: googleCertBadge,
   },
   {
-    name: 'Python Essentials 1',
-    issuer: 'Cisco',
-    badgeUrl: pythonCertBadge,
+    name: 'Microsoft Certified: SQL AI Developer Associate',
+    issuer: 'Microsoft',
+    date: 'Nov 2026',
+    badgeUrl: microsoftDp800Badge,
   },
 ];
 
 export const certificationsEs: CertificationItem[] = [
-  {
-    name: 'Certificación de Microsoft: Desarrollador asociado de SQL AI',
-    issuer: 'Microsoft (DP-800)',
-    date: 'Noviembre 2026',
-    badgeUrl: microsoftDp800Badge,
-  },
   {
     name: 'AI-900: Azure AI Fundamentals',
     issuer: 'Microsoft',
@@ -57,8 +45,9 @@ export const certificationsEs: CertificationItem[] = [
     badgeUrl: googleCertBadge,
   },
   {
-    name: 'Python Essentials 1',
-    issuer: 'Cisco',
-    badgeUrl: pythonCertBadge,
+    name: 'Microsoft Certified: SQL AI Developer Associate',
+    issuer: 'Microsoft',
+    date: 'Nov. 2026',
+    badgeUrl: microsoftDp800Badge,
   },
 ];

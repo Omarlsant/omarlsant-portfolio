@@ -4,21 +4,21 @@ export const achievementsEn: AchievementItem[] = [
   {
     title: 'Devoteam & Google Madrid Hackathon',
     date: 'Nov 2026',
-    highlight: '1st Place · 1st of 6 teams',
+    highlight: '1st Place (1st of 6 teams)',
     description:
-      'Built and deployed from scratch on Google Cloud Run an AI-agent-ready e-commerce platform (100% milestones completed).',
+      'Team project (Hogar Kit): built and deployed on Google Cloud Run an AI-agent-ready e-commerce platform with Gemini / Vertex AI and prompt-injection defenses (100% milestones).',
   },
   {
-    title: 'Open Source: XERJ Corpus Hub',
+    title: 'Open Source - XERJ Corpus Hub',
     date: 'Oct 2026',
     highlight: 'Reference Module',
     description:
-      'TypeScript module from this portfolio (~250 lines across 4 files) selected for the public XERJ Corpus Hub.',
+      'TypeScript module from this portfolio (~250 lines across 4 files) selected for the public XERJ Corpus Hub as a reference implementation.',
   },
   {
     title: 'Fundación Princesa de Girona',
     date: 'Nov 2026',
-    highlight: 'Generación Talento · BBVA',
+    highlight: 'Generación Talento - BBVA',
     description:
       'Mentoring track and Tech Experience at BBVA focused on Agile, Design Thinking, and AI prototyping.',
   },
@@ -27,7 +27,7 @@ export const achievementsEn: AchievementItem[] = [
     date: 'Oct 2026',
     highlight: '4th of 9 teams',
     description:
-      'Led technical coordination and project delivery throughout the competition.',
+      'Coordinated the team, split tasks, and led technical delivery across the challenge milestones.',
   },
   {
     title: 'Nuwe & CaixaBank Hackathon',
@@ -48,31 +48,31 @@ export const achievementsEn: AchievementItem[] = [
 export const achievementsEs: AchievementItem[] = [
   {
     title: 'Hackathon Devoteam y Google Madrid',
-    date: 'Nov 2026',
-    highlight: '1.er puesto · 1.º de 6 equipos',
+    date: 'Nov. 2026',
+    highlight: '1.er puesto (1.º de 6 equipos)',
     description:
-      'Tienda online desplegada desde cero en Google Cloud Run para compras por agentes de IA (100 % de hitos completados).',
+      'Proyecto en equipo (Hogar Kit): tienda online desplegada en Google Cloud Run con Gemini / Vertex AI y defensas contra inyección de prompts (100 % de hitos).',
   },
   {
-    title: 'Open Source: XERJ Corpus Hub',
-    date: 'Oct 2026',
+    title: 'Open Source - XERJ Corpus Hub',
+    date: 'Oct. 2026',
     highlight: 'Implementación de referencia',
     description:
       'Módulo TypeScript de este portfolio (~250 líneas en 4 archivos) seleccionado para el Corpus Hub público de XERJ.',
   },
   {
     title: 'Fundación Princesa de Girona',
-    date: 'Nov 2026',
-    highlight: 'Generación Talento · BBVA',
+    date: 'Nov. 2026',
+    highlight: 'Generación Talento - BBVA',
     description:
       'Itinerario de mentoring y Tech Experience en BBVA en Agile, Design Thinking y prototipado con IA.',
   },
   {
     title: 'Samsung Dev Challenge 2026',
-    date: 'Oct 2026',
+    date: 'Oct. 2026',
     highlight: '4.º de 9 equipos',
     description:
-      'Liderazgo de la coordinación técnica y la entrega del proyecto.',
+      'Coordinación de equipo, reparto de tareas y entrega técnica de los retos.',
   },
   {
     title: 'Hackathon Nuwe y CaixaBank',

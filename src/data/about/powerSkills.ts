@@ -2,54 +2,54 @@ import { PowerSkillItem } from './types';
 
 export const powerSkillsEn: PowerSkillItem[] = [
   {
-    title: 'Ownership & Execution under Pressure',
+    title: 'Ownership & Timely Execution',
     description:
-      'End-to-end accountability across every delivery, keeping clear judgment in high-demand environments (up to 400 daily services).',
-    tags: ['Accountability', 'Decision-Making', 'Real-Time Resolution'],
+      'Accountability over every delivery, resolving incidents on time in demanding environments (150 - 400 covers/day).',
+    tags: ['Ownership', 'Timely Resolution', 'Reliability'],
   },
   {
     title: 'Business Mindset & Data Rigor',
     description:
-      'Background in Banking & Finance focused on protecting data consistency and prioritizing measurable business outcomes.',
-    tags: ['Business Acumen', 'Data Quality', 'Auditability'],
+      'Banking & Finance background applied to protecting data consistency while turning business needs into clear outputs.',
+    tags: ['Business Acumen', 'Data Quality', 'Traceability'],
   },
   {
-    title: 'Technical Communication & Collaboration',
+    title: 'Productive AI Control & Fast Adoption',
     description:
-      'Clear alignment across engineering and business teams in on-site, hybrid, or remote settings (Native Spanish, English B2).',
-    tags: ['Cross-Functional Teams', 'Agile', 'English B2'],
+      'I direct AI tooling under my own judgment to accelerate delivery without losing business focus. When a stack is new to me, I ramp up quickly through hands-on validation.',
+    tags: ['AI Productivity', 'Fast Ramp-Up', 'Hands-On Validation'],
   },
   {
-    title: 'Challenge Leadership & Engineering Standards',
+    title: 'Clear Communication & Team Delivery',
     description:
-      'Technical coordination in competitive hackathons and team deliveries, caring for maintainability and WCAG accessibility.',
-    tags: ['Technical Coordination', 'WCAG Accessibility', 'Continuous Learning'],
+      'Direct communication across technical profiles, clients, and business teams in agile workflows or hackathons (Native Spanish, English B2).',
+    tags: ['Cross-Functional Teams', 'Clear Reporting', 'English B2'],
   },
 ];
 
 export const powerSkillsEs: PowerSkillItem[] = [
   {
-    title: 'Ownership y Ejecución bajo Presión',
+    title: 'Ownership y Ejecución Oportuna',
     description:
-      'Responsabilidad real de extremo a extremo sobre cada entrega, decidiendo con claridad en picos de demanda (hasta 400 servicios diarios).',
-    tags: ['Accountability', 'Toma de decisiones', 'Resolución en tiempo real'],
+      'Responsabilidad sobre cada entrega, resolviendo incidencias a tiempo en entornos exigentes de 150 a 400 servicios diarios.',
+    tags: ['Ownership', 'Resolución oportuna', 'Fiabilidad'],
   },
   {
     title: 'Criterio de Negocio y Rigor del Dato',
     description:
-      'Base en Administración de Banca y Finanzas orientada a proteger la consistencia del dato y priorizar impacto real.',
+      'Formación en Banca y Finanzas aplicada a cuidar la consistencia del dato, traduciendo necesidades de negocio en resultados claros.',
     tags: ['Visión de negocio', 'Calidad del dato', 'Trazabilidad'],
   },
   {
-    title: 'Comunicación Técnica y Colaboración',
+    title: 'Productividad con IA y Adopción Rápida',
     description:
-      'Alineación clara entre equipos técnicos y negocio en entornos presenciales, híbridos o remotos (español nativo, inglés B2).',
-    tags: ['Trabajo transversal', 'Metodologías Agile', 'Inglés técnico B2'],
+      'Dirijo herramientas de IA bajo mi propio criterio para acelerar entregas técnicas sin perder foco en negocio. Cuando una tecnología es nueva para mí, la adopto rápido validando cada paso en práctica.',
+    tags: ['Productividad con IA', 'Curva rápida', 'Validación práctica'],
   },
   {
-    title: 'Liderazgo en Retos y Estándares de Producto',
+    title: 'Comunicación Clara y Trabajo en Equipo',
     description:
-      'Coordinación técnica en hackathons y proyectos en equipo, cuidando la mantenibilidad del código y la accesibilidad WCAG.',
-    tags: ['Coordinación técnica', 'Accesibilidad WCAG', 'Aprendizaje continuo'],
+      'Comunicación directa entre perfiles técnicos, clientes y negocio en equipos ágiles o hackathons (español nativo, inglés B2).',
+    tags: ['Equipos transversales', 'Comunicación clara', 'Inglés B2'],
   },
 ];

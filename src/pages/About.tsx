@@ -17,7 +17,7 @@ const About: React.FC = () => {
   return (
     <section id="about" className="py-16 md:py-24 text-slate-800 bg-slate-50">
       <div className="container mx-auto px-4 md:px-8 max-w-5xl">
-        <AboutHero intro={data.intro} pillars={data.valuePillars} />
+        <AboutHero intro={data.intro} />
         <ExperienceSection experience={data.experience} />
         <SkillsSection
           technicalSkills={data.technicalSkills}
