@@ -10,7 +10,7 @@ export const backendProjectsRaw: LocalizedProjectText[] = [
     type: 'Group',
     description: {
       en: 'Web application for hotel management built with Java, Spring MVC, and Hibernate ORM.',
-      es: 'Aplicación web para gestión hotelera desarrollada con Java, Spring MVC e Hibernate ORM.',
+      es: 'Aplicación web de gestión hotelera en Java, Spring MVC e Hibernate ORM.',
     },
     detailedDescription: {
       en: 'Enterprise web application deployed on Apache Tomcat for managing rooms, guests, reservations and incidents. Features layered architecture (Controller -> Service -> DAO), Hibernate ORM persistence over MySQL, HttpSession authentication with role-based access control, overbooking prevention, and global exception handling.',
@@ -40,11 +40,11 @@ export const backendProjectsRaw: LocalizedProjectText[] = [
     type: 'Individual',
     description: {
       en: 'Console application in Java 21 for product catalog, stock and shopping cart management, built strictly on pure Object-Oriented Programming principles.',
-      es: 'Aplicación de consola en Java 21 para la gestión de productos, inventario y carrito de compras, desarrollada bajo principios puros de Programación Orientada a Objetos.',
+      es: 'Aplicación de consola en Java 21 para gestión de productos, inventario y carrito de compras, estructurada bajo principios de Programación Orientada a Objetos.',
     },
     detailedDescription: {
-      en: 'Application built with Java 21 standard library (zero external frameworks or libraries) to model a full commercial domain. Implements interface contracts (GestionProductos, GestionClientes), inheritance and polymorphism (Producto, Perecedero, NoPerecedero), automatic stock replenishment, price decoupling in shopping cart via defensive copies, and a pure Java unit test suite.',
-      es: 'Aplicación desarrollada con la biblioteca estándar de Java 21 (sin frameworks ni librerías externas) para modelar un dominio comercial completo. Implementa contratos mediante interfaces (GestionProductos, GestionClientes), herencia y polimorfismo (Producto, Perecedero, NoPerecedero), reposición automática de stock, desacoplamiento de precios en el carrito mediante copias independientes, y una suite de pruebas unitarias puras en Java.',
+      en: 'Application using Java 21 standard library (zero external frameworks) to model a full commercial domain. Implements interface contracts (GestionProductos, GestionClientes), inheritance and polymorphism (Producto, Perecedero, NoPerecedero), automatic stock replenishment, price decoupling in shopping cart via defensive copies, and a pure Java unit test suite.',
+      es: 'Aplicación con la biblioteca estándar de Java 21 (sin frameworks externos) para modelar un dominio comercial completo. Incluye contratos mediante interfaces (GestionProductos, GestionClientes), herencia y polimorfismo (Producto, Perecedero, NoPerecedero), reposición automática de stock, desacoplamiento de precios en carrito mediante copias independientes y una suite de pruebas unitarias puras en Java.',
     },
     caseStudy: {
       en: {
@@ -70,7 +70,7 @@ export const backendProjectsRaw: LocalizedProjectText[] = [
     type: 'Individual',
     description: {
       en: 'Task management REST API built with Django and Django REST Framework, featuring interactive documentation and input validations.',
-      es: 'API REST de gestión de tareas construida con Django y Django REST Framework, con documentación interactiva y validaciones.',
+      es: 'API REST de gestión de tareas en Django y Django REST Framework, con documentación interactiva y validaciones.',
     },
     detailedDescription: {
       en: 'Modular REST API for the full task CRUD lifecycle built with Django and Django REST Framework. Features versioned routing (/tasks/api/v1/tasks/), interactive API documentation via CoreAPI (/tasks/docs/), Django admin panel integration (/admin/), reverse chronological ordering, strict title trimming and validation, and an automated unit test suite managed with uv.',
@@ -78,13 +78,13 @@ export const backendProjectsRaw: LocalizedProjectText[] = [
     },
     caseStudy: {
       en: {
-        problem: 'Develop a decoupled backend service for task tracking ensuring data integrity, immediate interactive documentation, and defensive input validation on REST endpoints.',
+        problem: 'Create a decoupled backend service for task tracking ensuring data integrity, immediate interactive documentation, and defensive input validation on REST endpoints.',
         architecturalDecision: 'Django REST Framework ModelViewSet architecture mapped to a Task model on SQLite managed via the high-performance uv package manager, centralizing endpoints in unified versioned routers.',
         technicalChallenge: 'Resolving dependency compatibility across Django, Django REST Framework, and CoreAPI documentation tools without unnecessary app registrations in INSTALLED_APPS.',
         metricsOrLearnings: 'Automated unit test suite verifying CRUD operations, empty title rejection, and clean routing across root URL, API, and interactive documentation.',
       },
       es: {
-        problem: 'Desarrollar un servicio backend desacoplado para gestión de tareas que garantice integridad de datos, documentación navegable inmediata y validación defensiva en endpoints REST.',
+        problem: 'Contar con un servicio backend desacoplado para gestión de tareas que garantice integridad de datos, documentación navegable inmediata y validación defensiva en endpoints REST.',
         architecturalDecision: 'Patrón ModelViewSet de Django REST Framework acoplado a un modelo Task sobre SQLite gestionado con el gestor de paquetes de alto rendimiento uv, centralizando endpoints en un enrutador unificado y versionado.',
         technicalChallenge: 'Ajuste y compatibilidad de dependencias entre Django, Django REST Framework y herramientas de documentación CoreAPI sin sobrecargar INSTALLED_APPS con paquetes no requeridos.',
         metricsOrLearnings: 'Suite de pruebas unitarias automatizadas verificando operaciones CRUD, rechazo de títulos vacíos y navegación en URLs raíz y documentación.',

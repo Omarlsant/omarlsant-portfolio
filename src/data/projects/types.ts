@@ -3,6 +3,23 @@ export type ProjectCategory = 'data' | 'ai' | 'backend' | 'fullstack';
 
 export type ProjectType = 'Group' | 'Individual';
 
+export interface LocalizedText {
+  en: string;
+  es: string;
+}
+
+export interface ProjectScreenshot {
+  src: string;
+  alt: string;
+  caption: string;
+}
+
+export interface LocalizedProjectScreenshot {
+  src: string;
+  alt: LocalizedText;
+  caption: LocalizedText;
+}
+
 export interface CaseStudy {
   problem: string;
   architecturalDecision: string;
@@ -23,12 +40,8 @@ export interface Project {
   featured?: boolean;
   featuredOrder?: number;
   highlightTag?: string;
+  screenshots?: ProjectScreenshot[];
   caseStudy?: CaseStudy;
-}
-
-export interface LocalizedText {
-  en: string;
-  es: string;
 }
 
 export interface LocalizedCaseStudy {
@@ -47,6 +60,7 @@ export interface LocalizedProjectText {
   featured?: boolean;
   featuredOrder?: number;
   highlightTag?: LocalizedText;
+  screenshots?: LocalizedProjectScreenshot[];
   description: LocalizedText;
   detailedDescription?: LocalizedText;
   caseStudy?: LocalizedCaseStudy;

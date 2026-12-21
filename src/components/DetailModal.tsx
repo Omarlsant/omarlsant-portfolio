@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { FaGithub, FaBookOpen, FaTimes, FaLock } from 'react-icons/fa';
 import { Project, STACK_CATEGORY_KEYS } from '../data/projects';
+import ProjectScreenshots from './projects/ProjectScreenshots';
 
 interface ProjectDetailModalProps {
   project: Project;
@@ -83,6 +84,11 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
           <div className="text-slate-600 leading-relaxed text-sm sm:text-base">
             <p>{detailedDescription || description}</p>
           </div>
+
+          <ProjectScreenshots
+            screenshots={project.screenshots}
+            title={t('projects.modal.screenshots')}
+          />
 
           {caseStudy && onOpenCaseStudy && (
             <div className="p-4 bg-sky-50/70 border border-sky-100 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">

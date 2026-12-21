@@ -13,7 +13,7 @@ const VISIBLE_TECHS = 3;
 
 /** Tarjeta compacta del catálogo por categorías. */
 const ProjectCard: React.FC<ProjectCardProps> = ({ project, onDetailsClick, onCaseStudyClick }) => {
-  const techLine = project.technologies.slice(0, VISIBLE_TECHS).join(' · ');
+  const techLine = project.technologies.slice(0, VISIBLE_TECHS).join(' | ');
 
   return (
     <article className="flex flex-col h-full bg-white border border-slate-200 rounded-2xl shadow-xl shadow-slate-200/50 p-6 sm:p-7 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-sky-300 hover:shadow-sky-100 group">

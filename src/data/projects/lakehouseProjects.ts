@@ -1,3 +1,6 @@
+import lakehouseMonitorImg from '../../assets/images/novabank/lakehouse-monitor.webp';
+import xrayShapImg from '../../assets/images/novabank/xray-shap.webp';
+import testsAndBuildImg from '../../assets/images/novabank/tests-and-build.webp';
 import { LocalizedProjectText } from './types';
 
 export const lakehouseProjectsRaw: LocalizedProjectText[] = [
@@ -10,9 +13,44 @@ export const lakehouseProjectsRaw: LocalizedProjectText[] = [
     isPrivateRepo: true,
     type: 'Individual',
     highlightTag: {
-      en: 'Medallion Lakehouse · Streaming & Explainable ML',
-      es: 'Lakehouse Medallion · Streaming y ML Explicable',
+      en: 'Medallion Lakehouse | Streaming & Explainable ML (Synthetic Data)',
+      es: 'Lakehouse Medallion | Streaming y ML Explicable (Datos sintéticos)',
     },
+    screenshots: [
+      {
+        src: lakehouseMonitorImg,
+        alt: {
+          en: 'NovaBank Medallion Lakehouse monitor showing Bronze, Silver, Pandera quarantine, Gold, and MLflow run',
+          es: 'Monitor Medallion de NovaBank con capas Bronze, Silver, Cuarentena Pandera, Gold y ejecución MLflow',
+        },
+        caption: {
+          en: 'Medallion monitor (Bronze, Silver, Pandera quarantine, and Gold) and MLflow run over synthetic data.',
+          es: 'Monitor Medallion (Bronze, Silver, Cuarentena Pandera y Gold) y ejecución MLflow sobre datos sintéticos.',
+        },
+      },
+      {
+        src: xrayShapImg,
+        alt: {
+          en: 'NovaBank FCP X-Ray inspector displaying real-time Redpanda alerts and SHAP explainability bars',
+          es: 'Inspector Rayos X FCP de NovaBank con alertas en tiempo real de Redpanda y barras de explicabilidad SHAP',
+        },
+        caption: {
+          en: 'FCP X-Ray inspector: real-time Redpanda alerts with human-readable SHAP factors on synthetic profiles.',
+          es: 'Inspector Rayos X FCP: alertas en tiempo real (Redpanda) con factores SHAP legibles sobre perfiles sintéticos.',
+        },
+      },
+      {
+        src: testsAndBuildImg,
+        alt: {
+          en: 'NovaBank terminal showing 33 passing pytest tests, frontend Vite build, and ruff lint checks',
+          es: 'Terminal de NovaBank con 33 pruebas pytest en verde, compilación Vite y chequeo ruff',
+        },
+        caption: {
+          en: 'Automated quality suite: 33 pytest checks, frontend production build, and ruff static analysis passing.',
+          es: 'Suite de calidad automatizada: 33 pruebas en pytest, build de frontend y análisis estático con ruff en verde.',
+        },
+      },
+    ],
     technologies: [
       'Python 3.12',
       'PySpark',
@@ -35,70 +73,25 @@ export const lakehouseProjectsRaw: LocalizedProjectText[] = [
       'pytest',
     ],
     description: {
-      en: 'End-to-end Financial Crime Prevention (FCP/AML) Data Lakehouse with Medallion architecture, Redpanda streaming, Pandera data quality quarantine, DuckDB analytics, explainable ML (SHAP), and Power BI integration.',
-      es: 'Plataforma Data Lakehouse end-to-end de Prevención de Delitos Financieros (FCP/AML) con arquitectura Medallion, streaming en Redpanda, cuarentena de calidad con Pandera, analítica DuckDB, ML explicable (SHAP) e integración con Power BI.',
+      en: 'End-to-end FCP/AML Data Lakehouse on synthetic data (~500,000 transactions): PySpark + Delta Lake Medallion, Pandera quarantine, Redpanda streaming, DuckDB SQL, explainable ML (SHAP), and 33 automated tests.',
+      es: 'Data Lakehouse FCP/AML sobre datos sintéticos (~500.000 transacciones): arquitectura Medallion en PySpark y Delta Lake, cuarentena con Pandera, streaming en Redpanda, DuckDB, ML explicable (SHAP) y 33 pruebas automatizadas.',
     },
     detailedDescription: {
-      en: 'Banking-grade FCP/AML platform unifying multi-channel transactions and KYC records (~500,000 modeled operations with controlled defect injection) under a Zero Black Boxes approach. Built on an OLTP PostgreSQL 16 schema feeding a PySpark + Delta Lake Medallion architecture (Bronze partitioned by tx_date, Silver with Window Function deduplication and Pandera quarantine reconciliation, Gold with 5 deterministic FCP rules plus Isolation Forest, TreeSHAP top-3 explanations, and MLflow). Includes Redpanda Structured Streaming, FastAPI REST/WebSocket telemetry, read-only DuckDB ACID snapshots, Power BI Parquet export, configurable Azure ADLS Gen2 (abfss://) storage, and 33 automated pytest checks in GitHub Actions.',
-      es: 'Plataforma FCP/AML que unifica operaciones financieras multicanal y datos KYC (~500.000 movimientos modelados con inyección controlada de defectos) bajo el enfoque Zero Black Boxes. Parte de un esquema OLTP ACID en PostgreSQL 16 hacia una arquitectura Medallion en PySpark y Delta Lake (Bronze particionado por tx_date, Silver con deduplicación por Window Functions y cuarentena auditable en Pandera, y Gold con 5 reglas FCP deterministas más Isolation Forest, explicabilidad TreeSHAP top-3 y MLflow). Integra streaming con Redpanda, API REST/WebSocket en FastAPI, consultas DuckDB de solo lectura sobre instantáneas ACID, exportador para Power BI, almacenamiento configurable Azure ADLS Gen2 (abfss://) y 33 pruebas automatizadas en pytest con CI en GitHub Actions.',
+      en: 'Financial crime prevention (FCP/AML) platform built on synthetic data (~500,000 transactions with controlled defect injection) without opaque models. An OLTP PostgreSQL 16 schema feeds a PySpark + Delta Lake Medallion architecture (Bronze partitioned by tx_date, Silver with Window Function deduplication and Pandera quarantine reconciliation, Gold with 5 deterministic FCP rules, Isolation Forest, TreeSHAP top-3 explanations, and MLflow). Includes Redpanda Structured Streaming, FastAPI REST/WebSocket telemetry, read-only DuckDB ACID snapshots, Power BI Parquet export, configurable Azure ADLS Gen2 (abfss://) storage, and 33 pytest checks in GitHub Actions.',
+      es: 'Plataforma de prevención de delitos financieros (FCP/AML) sobre datos sintéticos (~500.000 transacciones con inyección controlada de defectos) sin cajas negras. Un esquema OLTP ACID en PostgreSQL 16 alimenta una arquitectura Medallion en PySpark y Delta Lake (Bronze particionado por tx_date, Silver con deduplicación por Window Functions y cuarentena auditable en Pandera, y Gold con 5 reglas FCP deterministas, Isolation Forest, explicabilidad TreeSHAP top-3 y MLflow). Integra Redpanda Structured Streaming, API REST/WebSocket en FastAPI, consultas DuckDB de solo lectura, exportador para Power BI, almacenamiento configurable en Azure ADLS Gen2 (abfss://) y 33 pruebas automatizadas en pytest con CI en GitHub Actions.',
     },
     caseStudy: {
       en: {
-        problem: 'Unifying multi-channel financial transactions containing schema defects with KYC profiles for AML/fraud detection while eliminating opaque ML decisions and guaranteeing full auditability.',
-        architecturalDecision: 'Designed a Template Method Medallion Lakehouse on PySpark and Delta Lake with strict Pandera (lazy=True) quarantine isolation, paired with Redpanda Structured Streaming, read-only DuckDB queries over active _delta_log snapshots, and configurable Azure ADLS Gen2 paths.',
-        technicalChallenge: 'Preventing Time Travel duplicate reads in DuckDB/Power BI and guaranteeing exact batch reconciliation (Bronze == Silver + Quarantine + Duplicates) without Python UDF bottlenecks.',
-        metricsOrLearnings: 'Verified end-to-end across ~500,000 modeled transactions with all 5 FCP rules + ML-01 + top-3 SHAP factors, backed by 33 pytest checks (unit, PySpark, API/WebSocket, Power BI export, Azure abfss:// parameterization, and AST code-standard audit) plus CI.',
+        problem: 'Unifying multi-channel financial transactions containing schema defects with KYC profiles for AML/fraud detection while keeping every decision auditable and explainable.',
+        architecturalDecision: 'Built a Template Method Medallion Lakehouse on PySpark and Delta Lake with Pandera (lazy=True) quarantine isolation, paired with Redpanda Structured Streaming, read-only DuckDB queries over active _delta_log snapshots, and configurable Azure ADLS Gen2 paths.',
+        technicalChallenge: 'Preventing Time Travel duplicate reads in DuckDB and Power BI while guaranteeing exact reconciliation (Bronze == Silver + Quarantine + Duplicates) with native PySpark Window Functions instead of slow Python UDFs.',
+        metricsOrLearnings: 'Verified end-to-end on ~500,000 synthetic transactions covering 5 FCP rules + ML-01 + top-3 SHAP explanations, backed by 33 pytest checks (unit, PySpark, API/WebSocket, Power BI export, Azure abfss:// parameterization, and AST code-standard checks) plus CI.',
       },
       es: {
-        problem: 'Unificar operaciones financieras multicanal con incidencias de calidad y perfiles KYC para detección AML y fraude, evitando modelos opacos y garantizando trazabilidad auditable completa.',
-        architecturalDecision: 'Arquitectura Medallion (patrón Template Method) sobre PySpark y Delta Lake con aislamiento de defectos en Pandera (lazy=True), combinada con Redpanda Structured Streaming, consultas DuckDB sobre instantáneas ACID activas del _delta_log y soporte configurable para Azure ADLS Gen2.',
-        technicalChallenge: 'Evitar lecturas duplicadas por Time Travel en DuckDB y Power BI, y garantizar la reconciliación exacta (Bronze == Silver + Cuarentena + Duplicados) usando Window Functions nativas sin UDFs.',
-        metricsOrLearnings: 'Ciclo completo verificado sobre ~500.000 movimientos con detección de las 5 reglas FCP + ML-01 + top-3 factores SHAP, respaldado por 33 pruebas en pytest (unitarias, PySpark, API/WebSocket, Power BI, Azure abfss:// y auditoría AST) y CI en GitHub Actions.',
-      },
-    },
-  },
-  {
-    id: 'de-4',
-    category: 'data',
-    title: 'NovaBank Lakehouse Core (Batch & ML)',
-    featured: false,
-    isPrivateRepo: true,
-    type: 'Individual',
-    technologies: [
-      'Python 3.12',
-      'PySpark',
-      'Delta Lake',
-      'PostgreSQL 16',
-      'Pandera',
-      'DuckDB',
-      'Scikit-Learn',
-      'SHAP',
-      'MLflow',
-      'PyArrow',
-      'Docker Compose',
-      'pytest',
-      'ruff',
-    ],
-    description: {
-      en: 'Foundational Batch Data Engineering and Explainable ML engine (OLTP + Medallion Delta Lake + DuckDB) preceding the full real-time NovaBank platform.',
-      es: 'Núcleo fundacional de ingeniería de datos Batch y ML explicable (OLTP + Medallion Delta Lake + DuckDB) previo a la plataforma completa en tiempo real.',
-    },
-    detailedDescription: {
-      en: 'Modular backend data engineering core focused exclusively on Phases 1 to 3 of the FCP/AML lifecycle: PostgreSQL 16 OLTP ingestion (~500,000 modeled transactions via COPY FROM STDIN plus dirty legacy CSVs), Bronze/Silver/Gold Delta Lake Medallion pipelines with PySpark Window Functions and Pandera quarantine reconciliation, 5 Strategy-pattern FCP rules + Isolation Forest with TreeExplainer SHAP and MLflow SQLite tracking, read-only DuckDB analytical layer, and automated AST static governance (<= 200 lines/file, <= 50 lines/function) with 7 pytest suites.',
-      es: 'Núcleo modular de ingeniería de datos enfocado exclusivamente en las fases 1 a 3 del ciclo FCP/AML: ingesta OLTP en PostgreSQL 16 (~500.000 movimientos con COPY FROM STDIN y CSV heredado con defectos), pipelines Medallion Bronze/Silver/Gold en Delta Lake con Window Functions en PySpark y reconciliación en Pandera, 5 reglas FCP bajo patrón Strategy + Isolation Forest con TreeExplainer SHAP y MLflow SQLite, repositorio analítico DuckDB de solo lectura y auditoría estática AST (<= 200 líneas/archivo, <= 50 líneas/función) con 7 módulos de pruebas en pytest.',
-    },
-    caseStudy: {
-      en: {
-        problem: 'Establish a clean, testable, decoupled batch Lakehouse foundation for financial crime analytics before introducing real-time streaming, APIs, and frontend complexity.',
-        architecturalDecision: 'Separated OLTP ingestion, Template Method Medallion transformations, Strategy FCP rules, and DuckDB read-only analytics with strict AST code-size governance enforced by automated tests.',
-        technicalChallenge: 'Designing idempotent deduplication, FX normalization to EUR, and lazy Pandera quarantine checks with zero data loss across ~500,000 modeled records and ~1.5% corrupted CSV rows.',
-        metricsOrLearnings: 'Delivered a verified Gold/ML/DuckDB core across 7 pytest modules and ruff linting, serving as the architectural foundation evolved into NovaBank FCP Lakehouse.',
-      },
-      es: {
-        problem: 'Establecer una base Lakehouse batch limpia, testeable y desacoplada para analítica de delitos financieros antes de incorporar streaming en tiempo real, APIs y frontal.',
-        architecturalDecision: 'Separación estricta entre ingesta OLTP, transformaciones Medallion (Template Method), reglas FCP (Strategy) y analítica DuckDB de solo lectura, bajo auditoría estática AST automatizada.',
-        technicalChallenge: 'Diseñar deduplicación idempotente, conversión FX a EUR y validaciones Pandera en cuarentena sin pérdida de registros sobre ~500.000 operaciones modeladas y ~1,5 % de registros heredados corruptos.',
-        metricsOrLearnings: 'Núcleo Gold/ML/DuckDB verificado con 7 módulos en pytest y ruff, que sirvió como base arquitectónica para la evolución posterior de NovaBank FCP Lakehouse.',
+        problem: 'Unificar operaciones financieras multicanal con incidencias de calidad y perfiles KYC para detección AML y fraude, manteniendo cada decisión auditable y explicable.',
+        architecturalDecision: 'Arquitectura Medallion (patrón Template Method) sobre PySpark y Delta Lake con aislamiento de defectos en Pandera (lazy=True), combinada con Redpanda Structured Streaming, consultas DuckDB sobre instantáneas ACID del _delta_log y rutas configurables en Azure ADLS Gen2.',
+        technicalChallenge: 'Evitar lecturas duplicadas por Time Travel en DuckDB y Power BI, garantizando reconciliación exacta (Bronze == Silver + Cuarentena + Duplicados) con Window Functions nativas en PySpark sin UDFs.',
+        metricsOrLearnings: 'Verificado de extremo a extremo sobre ~500.000 transacciones sintéticas con 5 reglas FCP + ML-01 + top-3 factores SHAP, respaldado por 33 pruebas en pytest (unitarias, PySpark, API/WebSocket, Power BI, Azure abfss:// y auditoría AST) y CI en GitHub Actions.',
       },
     },
   },
