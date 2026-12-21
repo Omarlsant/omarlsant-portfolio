@@ -2,7 +2,7 @@
 
 Portfolio profesional desplegado en GitHub Pages: **[omarlsant.github.io/omarlsant-portfolio](https://omarlsant.github.io/omarlsant-portfolio/)**
 
-Presenta mi perfil como **Data Engineer (Data & AI)** enfocado en SQL, Python, PySpark, Delta Lake, Azure, GCP e IA aplicada, con experiencia en entornos Backend y Frontend.
+Presenta mi perfil como **Data Engineer (Data & AI)** enfocado en SQL, Python, PySpark, Delta Lake, Azure e IA aplicada, con experiencia en entornos Backend y Frontend.
 
 ## Qué incluye
 
