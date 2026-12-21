@@ -10,33 +10,9 @@
     "closeMenu": "Cerrar menú principal"
   },
   "home": {
-    "available": "Disponible para contratación",
+    "available": "Disponible para incorporación inmediata",
     "name": "Omar Lengua",
-    "title": "Data Engineer | SQL, Python, Azure e IA Aplicada",
-    "heroDesc": "Construyo pipelines de datos fiables, gobernados y listos para alimentar soluciones de IA aplicada y negocio.",
-    "cards": {
-      "projects": {
-        "title": "Mis Proyectos",
-        "desc": "Explora mis arquitecturas en Data Engineering, plataformas Lakehouse, IA aplicada y servicios backend."
-      },
-      "about": {
-        "title": "Sobre Mí",
-        "desc": "Conoce mi trayectoria, certificación Azure DP-800, stack técnico y experiencia."
-      },
-      "contact": {
-        "title": "Hablemos",
-        "desc": "¿Oportunidades como Jr. Data Engineer o Data-to-AI? Ponte en contacto."
-      },
-      "explore": "Explorar"
-    },
-    "strategy": {
-      "title": "Del Dato al Impacto en Negocio",
-      "descPart1": "Mi foco cubre el ciclo completo del dato (Data-to-AI): combino",
-      "backend": "Ingeniería de Datos y Cloud",
-      "descPart2": "con",
-      "dataAi": "IA Aplicada",
-      "descPart3": "para construir sistemas fiables, auditables y orientados a resultados."
-    },
+    "title": "Data Engineer | SQL, Python, Azure, GCP e IA Aplicada",
     "featured": {
       "title": "Muestra de Proyectos",
       "exploreRepo": "Explorar Repositorio",
@@ -56,7 +32,8 @@
     "problemTitle": "El Problema y Contexto",
     "architectureTitle": "Decisiones de Arquitectura",
     "challengeTitle": "Desafío Técnico y Solución",
-    "metricsTitle": "Resultados y Aprendizajes",
+    "metricsTitle": "Resultados y Alcance Verificado",
+    "screenshotsTitle": "Capturas del Sistema y Pruebas",
     "close": "Cerrar caso de estudio",
     "exploreRepo": "Explorar Repositorio"
   },
@@ -66,7 +43,7 @@
     "capabilities": "Competencias",
     "technicalStack": "Stack Técnico",
     "softSkills": "Power Skills",
-    "education": "Educación",
+    "education": "Formación",
     "certifications": "Certificaciones",
     "volunteering": "Voluntariado",
     "languages": "Idiomas",
@@ -75,11 +52,11 @@
   },
   "projects": {
     "title": "Mi Arquitectura y Proyectos",
-    "desc": "Arquitecturas y soluciones organizadas según la jerarquía de mi stack: ingeniería de datos y cloud en primer plano, IA aplicada y base de backend y producto.",
+    "desc": "Tres proyectos principales verificados con capturas y pruebas automatizadas, seguidos de trabajos complementarios ordenados por prioridad de stack.",
     "featured": {
       "highlight": "Proyectos",
       "rest": "Destacados",
-      "desc": "Selección principal alineada con el enfoque Data-to-AI: pipelines Medallion gobernados, motores híbridos de baja latencia, asistentes LLM seguros y arquitecturas RAG.",
+      "desc": "Sistemas verificados de extremo a extremo con alcance honesto: datos sintéticos, benchmarks locales y trabajo en equipo claramente indicados.",
       "keyStack": "Stack clave"
     },
     "stack": {
@@ -87,33 +64,33 @@
         "label": "Data Engineering y Cloud",
         "highlight": "Data Engineering",
         "rest": "y Cloud",
-        "desc": "Pipelines batch, calidad de datos, modelado analítico y exploración sobre conjuntos estructurados."
+        "desc": "Extracción estructurada, pipelines de datos y preparación analítica en Python."
       },
       "ai": {
         "label": "IA Aplicada y Machine Learning",
         "highlight": "IA Aplicada",
         "rest": "y Machine Learning",
-        "desc": "Modelos supervisados, pipelines de entrenamiento reproducibles y sistemas con LLMs."
+        "desc": "Plataformas RAG, integración de LLMs y modelos supervisados reproducibles."
       },
       "backend": {
         "label": "Backend",
         "highlight": "Backend",
         "rest": "",
-        "desc": "APIs REST, persistencia relacional ACID, arquitectura orientada a objetos y pruebas automatizadas."
+        "desc": "APIs REST, persistencia relacional, arquitectura limpia y pruebas automatizadas."
       },
       "fullstack": {
         "label": "Frontend",
         "highlight": "Frontend",
         "rest": "",
-        "desc": "Interfaces interactivas, observabilidad y aplicaciones web completas en React y TypeScript."
+        "desc": "Interfaces rápidas en React y TypeScript para producto y observabilidad."
       }
     },
     "card": {
       "moreDetails": "Más Detalles",
       "watchCode": "Ver Código",
       "privateRepo": "Privado",
-      "privateRepoNote": "Repositorio privado en desarrollo · Caso de estudio disponible",
-      "group": "Grupal",
+      "privateRepoNote": "Repositorio privado (recorrido técnico disponible en entrevista)",
+      "group": "En equipo",
       "individual": "Individual",
       "viewCaseStudy": "Ver Caso de Estudio"
     },
@@ -121,13 +98,14 @@
       "close": "Cerrar modal",
       "category": "Categoría",
       "technologies": "Tecnologías Utilizadas:",
+      "screenshots": "Capturas y Evidencia Técnica:",
       "viewCode": "Ver Código en GitHub"
     }
   },
   "contact": {
     "title": "Contáctame",
-    "desc": "¿Tienes alguna consulta o te interesa colaborar? Escríbeme a través de cualquiera de los siguientes canales.",
-    "location": "Madrid, España · Híbrido o remoto · Disponibilidad inmediata"
+    "desc": "¿Buscas perfil de Data Engineering o IA aplicada para tu equipo? Escríbeme por cualquiera de estos canales.",
+    "location": "Madrid, España | Híbrido o remoto | Incorporación inmediata"
   },
   "footer": {
     "navigation": "Navegación",
@@ -140,6 +118,6 @@
   "common": {
     "copyEmail": "Copiar email",
     "copied": "¡Copiado!",
-    "toastEmailCopied": "¡Email copiado al portapapeles! 📋"
+    "toastEmailCopied": "Email copiado al portapapeles"
   }
 }

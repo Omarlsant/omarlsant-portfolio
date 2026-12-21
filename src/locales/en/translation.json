@@ -10,33 +10,9 @@
     "closeMenu": "Close main menu"
   },
   "home": {
-    "available": "Available for hiring",
+    "available": "Available for immediate start",
     "name": "Omar Lengua",
-    "title": "Data Engineer | SQL, Python, Azure & Applied AI",
-    "heroDesc": "I build reliable, well-governed data pipelines ready to power production AI and business solutions.",
-    "cards": {
-      "projects": {
-        "title": "My Projects",
-        "desc": "Explore my architectures across Data Engineering, Lakehouse platforms, applied AI, and backend services."
-      },
-      "about": {
-        "title": "About Me",
-        "desc": "Learn about my background, Azure DP-800 certification, technical stack, and experience."
-      },
-      "contact": {
-        "title": "Let's Talk",
-        "desc": "Jr. Data Engineer or Data-to-AI opportunities? Get in touch."
-      },
-      "explore": "Explore"
-    },
-    "strategy": {
-      "title": "From Reliable Data to Applied AI",
-      "descPart1": "My focus covers the end-to-end Data-to-AI lifecycle: combining",
-      "backend": "Data Engineering & Cloud",
-      "descPart2": "with",
-      "dataAi": "Applied AI",
-      "descPart3": "to build reliable, auditable, business-ready systems."
-    },
+    "title": "Data Engineer | SQL, Python, Azure, GCP & Applied AI",
     "featured": {
       "title": "Project Showcase",
       "exploreRepo": "Explore Repository",
@@ -56,7 +32,8 @@
     "problemTitle": "The Problem & Context",
     "architectureTitle": "Architectural Decisions",
     "challengeTitle": "Technical Challenge & Solution",
-    "metricsTitle": "Key Outcomes & Learnings",
+    "metricsTitle": "Verified Outcomes & Scope",
+    "screenshotsTitle": "System Screenshots & Tests",
     "close": "Close case study modal",
     "exploreRepo": "Explore Repository"
   },
@@ -75,11 +52,11 @@
   },
   "projects": {
     "title": "My Architecture & Projects",
-    "desc": "Architectures and solutions ordered by stack priority: Data Engineering & Cloud first, followed by Applied AI and supporting Backend and Frontend work.",
+    "desc": "Three verified flagship projects with screenshots and automated tests, followed by complementary work ordered by stack priority.",
     "featured": {
       "highlight": "Featured",
       "rest": "Projects",
-      "desc": "Core Data-to-AI selection: governed Medallion pipelines, low-latency hybrid engines, hardened LLM assistants, and full-stack RAG architectures.",
+      "desc": "End-to-end verified systems with transparent scope: synthetic data, local benchmarks, and team work clearly stated.",
       "keyStack": "Key stack"
     },
     "stack": {
@@ -87,33 +64,33 @@
         "label": "Data Engineering & Cloud",
         "highlight": "Data Engineering",
         "rest": "& Cloud",
-        "desc": "Batch pipelines, data quality validation, analytical modeling, and structured dataset exploration."
+        "desc": "Structured extraction, data pipelines, and analytical preparation in Python."
       },
       "ai": {
         "label": "Applied AI & Machine Learning",
         "highlight": "Applied AI",
         "rest": "& Machine Learning",
-        "desc": "Supervised models, reproducible training pipelines, and applied LLM systems."
+        "desc": "RAG platforms, LLM integration, and reproducible supervised ML workflows."
       },
       "backend": {
         "label": "Backend",
         "highlight": "Backend",
         "rest": "",
-        "desc": "REST APIs, ACID relational persistence, object-oriented design, and automated testing."
+        "desc": "REST APIs, relational persistence, clean architecture, and automated testing."
       },
       "fullstack": {
         "label": "Frontend",
         "highlight": "Frontend",
         "rest": "",
-        "desc": "Interactive interfaces, observability dashboards, and web applications in React and TypeScript."
+        "desc": "Fast React and TypeScript interfaces for product and observability."
       }
     },
     "card": {
       "moreDetails": "More Details",
       "watchCode": "Watch Code",
       "privateRepo": "Private",
-      "privateRepoNote": "Private repository in progress · Engineering case study available",
-      "group": "Group",
+      "privateRepoNote": "Private repository (technical walkthrough available in interviews)",
+      "group": "Team",
       "individual": "Individual",
       "viewCaseStudy": "View Case Study"
     },
@@ -121,13 +98,14 @@
       "close": "Close modal",
       "category": "Category",
       "technologies": "Technologies Used:",
+      "screenshots": "Screenshots & Technical Evidence:",
       "viewCode": "View Code on GitHub"
     }
   },
   "contact": {
     "title": "Get in Touch",
-    "desc": "Have a question or want to work together? Reach out through any of the channels below.",
-    "location": "Madrid, Spain · Hybrid or remote · Available immediately"
+    "desc": "Looking for a Data Engineering or Applied AI profile for your team? Reach out through any of these channels.",
+    "location": "Madrid, Spain | Hybrid or remote | Immediate availability"
   },
   "footer": {
     "navigation": "Navigation",
@@ -140,6 +118,6 @@
   "common": {
     "copyEmail": "Copy email",
     "copied": "Copied!",
-    "toastEmailCopied": "Email copied to clipboard! 📋"
+    "toastEmailCopied": "Email copied to clipboard"
   }
 }

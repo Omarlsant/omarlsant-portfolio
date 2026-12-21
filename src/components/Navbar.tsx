@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import logoimg from '../assets/images/f.png';
+import logoimg from '../assets/images/other/f.png';
 import { FaBars, FaTimes } from 'react-icons/fa';
 import LanguageToggle from './LanguageToggle';
 

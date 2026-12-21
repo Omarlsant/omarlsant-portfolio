@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import constructionImage from '../assets/images/under.webp';
+import constructionImage from '../assets/images/other/under.webp';
 
 const UnderConstruction: React.FC = () => {
     return (

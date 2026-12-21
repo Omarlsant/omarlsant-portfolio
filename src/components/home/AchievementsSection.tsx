@@ -26,10 +26,10 @@ const AchievementsSection: React.FC<AchievementsSectionProps> = ({ achievements 
         {achievements.map((item) => (
           <article
             key={item.title}
-            className="bg-white border border-slate-100 hover:border-sky-200 rounded-2xl p-6 shadow-lg shadow-slate-200/40 transition-all duration-200 flex flex-col text-left"
+            className="group bg-white border border-slate-200/80 hover:border-sky-300 rounded-2xl p-6 shadow-md shadow-slate-200/50 hover:shadow-xl hover:shadow-sky-100/60 hover:-translate-y-1.5 transition-all duration-300 flex flex-col text-left"
           >
             <div className="flex items-center justify-between gap-2 mb-3">
-              <span className="text-xs font-bold uppercase tracking-wider text-sky-600">
+              <span className="text-xs font-bold uppercase tracking-wider text-sky-600 group-hover:text-sky-700 transition-colors">
                 {item.highlight}
               </span>
               <span className="text-xs font-semibold text-slate-400 whitespace-nowrap">
@@ -37,7 +37,7 @@ const AchievementsSection: React.FC<AchievementsSectionProps> = ({ achievements 
               </span>
             </div>
 
-            <h3 className="text-base font-bold text-slate-900 mb-2 leading-snug">
+            <h3 className="text-base font-bold text-slate-900 group-hover:text-sky-700 transition-colors mb-2 leading-snug">
               {item.title}
             </h3>
             <p className="text-sm text-slate-600 leading-relaxed">
