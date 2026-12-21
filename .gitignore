@@ -28,6 +28,7 @@ dist-ssr
 .env.*
 
 # Internal planning, audit, and context documentation
+harness/
 AUDIT_REPORT.md
 BRIEF_ALINEACION_CV_PORTFOLIO.md
 CONTEXT-AGENT.md
